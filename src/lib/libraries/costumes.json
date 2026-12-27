@@ -1,9 +1,9 @@
 [
  {
-  "assetId": "c02f893fd25bf00b273edf3b276d4419",
+  "assetId": "f1071f3324a762a4d3a55a16c80dfee4",
   "name": "Otter a",
   "bitmapResolution": 1,
-  "md5ext": "c02f893fd25bf00b273edf3b276d4419.svg",
+  "md5ext": "f1071f3324a762a4d3a55a16c80dfee4.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -12,10 +12,10 @@
   ]
  },
  {
-  "assetId": "823a83b72f8d4be10295a6a895cf6255",
+  "assetId": "ce1637d818f17fe2dd78a5cb1c459b6d",
   "name": "Otter b",
   "bitmapResolution": 1,
-  "md5ext": "823a83b72f8d4be10295a6a895cf6255.svg",
+  "md5ext": "ce1637d818f17fe2dd78a5cb1c459b6d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -24,10 +24,10 @@
   ]
  },
  {
-  "assetId": "589dde5126e4c10efd160fbcd783d687",
+  "assetId": "21659cd1fea73d93519e14b331b69106",
   "name": "Otter jump",
   "bitmapResolution": 1,
-  "md5ext": "589dde5126e4c10efd160fbcd783d687.svg",
+  "md5ext": "21659cd1fea73d93519e14b331b69106.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -36,10 +36,10 @@
   ]
  },
  {
-  "assetId": "4670bf9d55294e940276b59bf48ab08c",
+  "assetId": "87d6154cdbc6a406ca063910d61ae21b",
   "name": "Otter happy",
   "bitmapResolution": 1,
-  "md5ext": "4670bf9d55294e940276b59bf48ab08c.svg",
+  "md5ext": "87d6154cdbc6a406ca063910d61ae21b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -48,10 +48,10 @@
   ]
  },
  {
-  "assetId": "a5d0cc96207ccb38a5aa567a25425351",
+  "assetId": "a21fe929cd4da9efd3bdf49edebc21de",
   "name": "Owl a",
   "bitmapResolution": 1,
-  "md5ext": "a5d0cc96207ccb38a5aa567a25425351.svg",
+  "md5ext": "a21fe929cd4da9efd3bdf49edebc21de.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -60,10 +60,10 @@
   ]
  },
  {
-  "assetId": "440d5002a9fb8d3969ff068aaa6057c7",
+  "assetId": "d6b9d5014d850de9a761697fb57424ae",
   "name": "Owl b",
   "bitmapResolution": 1,
-  "md5ext": "440d5002a9fb8d3969ff068aaa6057c7.svg",
+  "md5ext": "d6b9d5014d850de9a761697fb57424ae.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -72,10 +72,10 @@
   ]
  },
  {
-  "assetId": "ee75228ac27f3e7cdb300153e49a3146",
+  "assetId": "df2235a54ccd12dae38f05d8afcc9eb2",
   "name": "Owl jump",
   "bitmapResolution": 1,
-  "md5ext": "ee75228ac27f3e7cdb300153e49a3146.svg",
+  "md5ext": "df2235a54ccd12dae38f05d8afcc9eb2.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -84,10 +84,10 @@
   ]
  },
  {
-  "assetId": "8f4d6fddd5d3ad299c6b316d4feaac9d",
+  "assetId": "fc8a85822707b660fb430495fe9250c3",
   "name": "Owl happy",
   "bitmapResolution": 1,
-  "md5ext": "8f4d6fddd5d3ad299c6b316d4feaac9d.svg",
+  "md5ext": "fc8a85822707b660fb430495fe9250c3.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -96,10 +96,10 @@
   ]
  },
  {
-  "assetId": "a8e6d2497b851d238b660a41ed3f52b3",
+  "assetId": "aac86596d235b378c105b0e2f36b4dcb",
   "name": "Red Panda a",
   "bitmapResolution": 1,
-  "md5ext": "a8e6d2497b851d238b660a41ed3f52b3.svg",
+  "md5ext": "aac86596d235b378c105b0e2f36b4dcb.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -108,10 +108,10 @@
   ]
  },
  {
-  "assetId": "97ac23df224b5cd098ad83f6ef188625",
+  "assetId": "faf868129e28703bc88c715dcd30e8e3",
   "name": "Red Panda b",
   "bitmapResolution": 1,
-  "md5ext": "97ac23df224b5cd098ad83f6ef188625.svg",
+  "md5ext": "faf868129e28703bc88c715dcd30e8e3.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -120,10 +120,10 @@
   ]
  },
  {
-  "assetId": "58f50678f39f2a6b8413fb10affdae17",
+  "assetId": "05ae4cc609bdf37e313da79a232387c9",
   "name": "Red Panda jump",
   "bitmapResolution": 1,
-  "md5ext": "58f50678f39f2a6b8413fb10affdae17.svg",
+  "md5ext": "05ae4cc609bdf37e313da79a232387c9.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -132,10 +132,10 @@
   ]
  },
  {
-  "assetId": "3f4fdd8c5f0912de04691eca567e8469",
+  "assetId": "d9be18c08f341a4e497cded6fc91e982",
   "name": "Red Panda happy",
   "bitmapResolution": 1,
-  "md5ext": "3f4fdd8c5f0912de04691eca567e8469.svg",
+  "md5ext": "d9be18c08f341a4e497cded6fc91e982.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -144,10 +144,10 @@
   ]
  },
  {
-  "assetId": "1bb88786ffcf89637048c4f7373732b0",
+  "assetId": "d5506f498e006ae57e38d3cf2fcdbaf7",
   "name": "Bear a",
   "bitmapResolution": 1,
-  "md5ext": "1bb88786ffcf89637048c4f7373732b0.svg",
+  "md5ext": "d5506f498e006ae57e38d3cf2fcdbaf7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -156,10 +156,10 @@
   ]
  },
  {
-  "assetId": "c7d7cae4a3f1e0672e95c3a6adad113a",
+  "assetId": "6031cb66ef06fc7842183407a01f5e7e",
   "name": "Bear b",
   "bitmapResolution": 1,
-  "md5ext": "c7d7cae4a3f1e0672e95c3a6adad113a.svg",
+  "md5ext": "6031cb66ef06fc7842183407a01f5e7e.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -168,10 +168,10 @@
   ]
  },
  {
-  "assetId": "a7fb38cdf6057f88ba2ff499a735fd53",
+  "assetId": "5b6f15bdd2b04a55d8c10fb303018a23",
   "name": "Bear jump",
   "bitmapResolution": 1,
-  "md5ext": "a7fb38cdf6057f88ba2ff499a735fd53.svg",
+  "md5ext": "5b6f15bdd2b04a55d8c10fb303018a23.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -180,10 +180,10 @@
   ]
  },
  {
-  "assetId": "23256afcbd2718ea51c694ed4c7afbfb",
+  "assetId": "5eda9de98c7b90a787135042a5f36887",
   "name": "Bear happy",
   "bitmapResolution": 1,
-  "md5ext": "23256afcbd2718ea51c694ed4c7afbfb.svg",
+  "md5ext": "5eda9de98c7b90a787135042a5f36887.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -192,10 +192,10 @@
   ]
  },
  {
-  "assetId": "94e88b336cbe6e36b3e8cad812009416",
+  "assetId": "c3f98c72dc01334f00ddd7e9cf6507e6",
   "name": "Fox a",
   "bitmapResolution": 1,
-  "md5ext": "94e88b336cbe6e36b3e8cad812009416.svg",
+  "md5ext": "c3f98c72dc01334f00ddd7e9cf6507e6.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -204,10 +204,10 @@
   ]
  },
  {
-  "assetId": "7a54df947c410552465f819645fb07f7",
+  "assetId": "716a81f36ec7f666c1c1615b737d3e82",
   "name": "Fox b",
   "bitmapResolution": 1,
-  "md5ext": "7a54df947c410552465f819645fb07f7.svg",
+  "md5ext": "716a81f36ec7f666c1c1615b737d3e82.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -216,10 +216,10 @@
   ]
  },
  {
-  "assetId": "08613f37b2dc790c800d35b684330ee2",
+  "assetId": "ff612c820ed2c9f040ad57445bbb8bd4",
   "name": "Fox jump",
   "bitmapResolution": 1,
-  "md5ext": "08613f37b2dc790c800d35b684330ee2.svg",
+  "md5ext": "ff612c820ed2c9f040ad57445bbb8bd4.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -228,10 +228,10 @@
   ]
  },
  {
-  "assetId": "23b9c32c98b38c4ef72837c27c0cfc0f",
+  "assetId": "2544307e18ea396ff1ddb508f11606e0",
   "name": "Fox happy",
   "bitmapResolution": 1,
-  "md5ext": "23b9c32c98b38c4ef72837c27c0cfc0f.svg",
+  "md5ext": "2544307e18ea396ff1ddb508f11606e0.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -240,10 +240,10 @@
   ]
  },
  {
-  "assetId": "3372350f7b9c1ad336667ba9e3c4e0d3",
+  "assetId": "99f709ad92c2552137d5c763532299a7",
   "name": "Rabbit a",
   "bitmapResolution": 1,
-  "md5ext": "3372350f7b9c1ad336667ba9e3c4e0d3.svg",
+  "md5ext": "99f709ad92c2552137d5c763532299a7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -252,10 +252,10 @@
   ]
  },
  {
-  "assetId": "ca8dc4855c91d55592cd68d48798498c",
+  "assetId": "c6788d55029d6d86cf7a1d32f56bdeee",
   "name": "Rabbit b",
   "bitmapResolution": 1,
-  "md5ext": "ca8dc4855c91d55592cd68d48798498c.svg",
+  "md5ext": "c6788d55029d6d86cf7a1d32f56bdeee.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -264,10 +264,10 @@
   ]
  },
  {
-  "assetId": "b63ff66f4e367a42ccdf0f8ebd9cb7e8",
+  "assetId": "d85757773827c5dac20fc309e75899f9",
   "name": "Rabbit jump",
   "bitmapResolution": 1,
-  "md5ext": "b63ff66f4e367a42ccdf0f8ebd9cb7e8.svg",
+  "md5ext": "d85757773827c5dac20fc309e75899f9.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -276,10 +276,10 @@
   ]
  },
  {
-  "assetId": "0e422396a18bbf11102dc1b02bf74c26",
+  "assetId": "31eb29a73946beb4637859a1aa96a157",
   "name": "Rabbit happy",
   "bitmapResolution": 1,
-  "md5ext": "0e422396a18bbf11102dc1b02bf74c26.svg",
+  "md5ext": "31eb29a73946beb4637859a1aa96a157.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -288,10 +288,10 @@
   ]
  },
  {
-  "assetId": "8023395cefd7edf91f0a047f3f568cd3",
+  "assetId": "69ef743353d958a66e89717c15feb50f",
   "name": "Raccoon a",
   "bitmapResolution": 1,
-  "md5ext": "8023395cefd7edf91f0a047f3f568cd3.svg",
+  "md5ext": "69ef743353d958a66e89717c15feb50f.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -300,10 +300,10 @@
   ]
  },
  {
-  "assetId": "d150b44c29242217ecb9b16c3e8f3b47",
+  "assetId": "c8d899355415fb8730cca62c87bcd153",
   "name": "Raccoon b",
   "bitmapResolution": 1,
-  "md5ext": "d150b44c29242217ecb9b16c3e8f3b47.svg",
+  "md5ext": "c8d899355415fb8730cca62c87bcd153.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -312,10 +312,10 @@
   ]
  },
  {
-  "assetId": "c8590e970985da183ca345abcae63e11",
+  "assetId": "e7f89f77d0247cf239bdce4a2f7d2b69",
   "name": "Raccoon jump",
   "bitmapResolution": 1,
-  "md5ext": "c8590e970985da183ca345abcae63e11.svg",
+  "md5ext": "e7f89f77d0247cf239bdce4a2f7d2b69.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -324,10 +324,10 @@
   ]
  },
  {
-  "assetId": "62dcea54657b8778cad8ab7f6817c3cd",
+  "assetId": "38690caa76863c2a219915405c3ba742",
   "name": "Raccoon happy",
   "bitmapResolution": 1,
-  "md5ext": "62dcea54657b8778cad8ab7f6817c3cd.svg",
+  "md5ext": "38690caa76863c2a219915405c3ba742.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -336,10 +336,10 @@
   ]
  },
  {
-  "assetId": "3dbb251862122aa4e39d8bb6fb21c97e",
+  "assetId": "ab5375b9835e6d8bf323bd2134ee734e",
   "name": "Frog a",
   "bitmapResolution": 1,
-  "md5ext": "3dbb251862122aa4e39d8bb6fb21c97e.svg",
+  "md5ext": "ab5375b9835e6d8bf323bd2134ee734e.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -348,10 +348,10 @@
   ]
  },
  {
-  "assetId": "5448dad54cb5fc506a5605279e74cc8d",
+  "assetId": "bad80091e4b6443b0bd43fa014279715",
   "name": "Frog b",
   "bitmapResolution": 1,
-  "md5ext": "5448dad54cb5fc506a5605279e74cc8d.svg",
+  "md5ext": "bad80091e4b6443b0bd43fa014279715.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -360,10 +360,10 @@
   ]
  },
  {
-  "assetId": "505dbb72e7d369045c4fb76d93485b6c",
+  "assetId": "241cf0f614df24bb522aa732b8f18b5b",
   "name": "Frog jump",
   "bitmapResolution": 1,
-  "md5ext": "505dbb72e7d369045c4fb76d93485b6c.svg",
+  "md5ext": "241cf0f614df24bb522aa732b8f18b5b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -372,10 +372,10 @@
   ]
  },
  {
-  "assetId": "c2795473a5714c6f7ccc64b357626a91",
+  "assetId": "ff741862bdd49d1fde4fa66dffad9ffa",
   "name": "Frog happy",
   "bitmapResolution": 1,
-  "md5ext": "c2795473a5714c6f7ccc64b357626a91.svg",
+  "md5ext": "ff741862bdd49d1fde4fa66dffad9ffa.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -384,10 +384,10 @@
   ]
  },
  {
-  "assetId": "ee650a55815ad8114b942024aa64428f",
+  "assetId": "5c7c065578a2d8aa9acb59aeda907777",
   "name": "Deer a",
   "bitmapResolution": 1,
-  "md5ext": "ee650a55815ad8114b942024aa64428f.svg",
+  "md5ext": "5c7c065578a2d8aa9acb59aeda907777.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -396,10 +396,10 @@
   ]
  },
  {
-  "assetId": "574314540d1e6649b65843149a841059",
+  "assetId": "c85277c30347e3cea333cbf8b6f423cd",
   "name": "Deer b",
   "bitmapResolution": 1,
-  "md5ext": "574314540d1e6649b65843149a841059.svg",
+  "md5ext": "c85277c30347e3cea333cbf8b6f423cd.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -408,10 +408,10 @@
   ]
  },
  {
-  "assetId": "19ef47641db473bc7e77a51b62bdfbef",
+  "assetId": "26e6c9ede06e4eccd42f21ec849ef410",
   "name": "Deer jump",
   "bitmapResolution": 1,
-  "md5ext": "19ef47641db473bc7e77a51b62bdfbef.svg",
+  "md5ext": "26e6c9ede06e4eccd42f21ec849ef410.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -420,10 +420,10 @@
   ]
  },
  {
-  "assetId": "db5f273bfaed8f32cea01adade270452",
+  "assetId": "c392c150f36b7dd618c4f8d7b1314531",
   "name": "Deer happy",
   "bitmapResolution": 1,
-  "md5ext": "db5f273bfaed8f32cea01adade270452.svg",
+  "md5ext": "c392c150f36b7dd618c4f8d7b1314531.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -432,10 +432,10 @@
   ]
  },
  {
-  "assetId": "9890fc568e67451e0fc8552c8c9e0797",
+  "assetId": "79a847df1a850c6941bd3a6bf9b157ca",
   "name": "Hedgehog a",
   "bitmapResolution": 1,
-  "md5ext": "9890fc568e67451e0fc8552c8c9e0797.svg",
+  "md5ext": "79a847df1a850c6941bd3a6bf9b157ca.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -444,10 +444,10 @@
   ]
  },
  {
-  "assetId": "3f2077da67a6ebf16d9af9181b826332",
+  "assetId": "0f3577407c720bf0f61e10af5b0e9482",
   "name": "Hedgehog b",
   "bitmapResolution": 1,
-  "md5ext": "3f2077da67a6ebf16d9af9181b826332.svg",
+  "md5ext": "0f3577407c720bf0f61e10af5b0e9482.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -456,10 +456,10 @@
   ]
  },
  {
-  "assetId": "acd9cd32ec701524039786f52181c499",
+  "assetId": "2032cf86bc53baa5bacf20c3ec36ea41",
   "name": "Hedgehog jump",
   "bitmapResolution": 1,
-  "md5ext": "acd9cd32ec701524039786f52181c499.svg",
+  "md5ext": "2032cf86bc53baa5bacf20c3ec36ea41.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -468,10 +468,10 @@
   ]
  },
  {
-  "assetId": "0652593779f9702cbae9084f1da28697",
+  "assetId": "64a323ec84d4d977f029bf13e6500521",
   "name": "Hedgehog happy",
   "bitmapResolution": 1,
-  "md5ext": "0652593779f9702cbae9084f1da28697.svg",
+  "md5ext": "64a323ec84d4d977f029bf13e6500521.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -480,10 +480,10 @@
   ]
  },
  {
-  "assetId": "ea40e0514b6e93225b4791760fd8f2a0",
+  "assetId": "fd7dbf62c35427772b43b1beb076370f",
   "name": "Beaver a",
   "bitmapResolution": 1,
-  "md5ext": "ea40e0514b6e93225b4791760fd8f2a0.svg",
+  "md5ext": "fd7dbf62c35427772b43b1beb076370f.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -492,10 +492,10 @@
   ]
  },
  {
-  "assetId": "61288bbee9a8655bec0b323a4b5ce83c",
+  "assetId": "b655b295a626d33c15916b23b595017d",
   "name": "Beaver b",
   "bitmapResolution": 1,
-  "md5ext": "61288bbee9a8655bec0b323a4b5ce83c.svg",
+  "md5ext": "b655b295a626d33c15916b23b595017d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -504,10 +504,10 @@
   ]
  },
  {
-  "assetId": "9c9b2a84b2b0e73f840a4bc740544ca7",
+  "assetId": "b6238d46ec17636ed68dbfc9f5fca168",
   "name": "Beaver jump",
   "bitmapResolution": 1,
-  "md5ext": "9c9b2a84b2b0e73f840a4bc740544ca7.svg",
+  "md5ext": "b6238d46ec17636ed68dbfc9f5fca168.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -516,10 +516,10 @@
   ]
  },
  {
-  "assetId": "7a77b1cde90ba233a24c797a8cd350f5",
+  "assetId": "86181e13ecc595498af19bbf4ba7a4a0",
   "name": "Beaver happy",
   "bitmapResolution": 1,
-  "md5ext": "7a77b1cde90ba233a24c797a8cd350f5.svg",
+  "md5ext": "86181e13ecc595498af19bbf4ba7a4a0.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -528,10 +528,10 @@
   ]
  },
  {
-  "assetId": "d379ba06181851f5c9d8aaba634dc2f2",
+  "assetId": "11f1133540f5766c6253b9ec34e18e0a",
   "name": "Squirrel a",
   "bitmapResolution": 1,
-  "md5ext": "d379ba06181851f5c9d8aaba634dc2f2.svg",
+  "md5ext": "11f1133540f5766c6253b9ec34e18e0a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -540,10 +540,10 @@
   ]
  },
  {
-  "assetId": "da7065135becb554cbff09b0e1a63194",
+  "assetId": "fb311bb38d07d19680e30778e421b31d",
   "name": "Squirrel b",
   "bitmapResolution": 1,
-  "md5ext": "da7065135becb554cbff09b0e1a63194.svg",
+  "md5ext": "fb311bb38d07d19680e30778e421b31d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -552,10 +552,10 @@
   ]
  },
  {
-  "assetId": "58de561db04b08496109fe1b8789a8ce",
+  "assetId": "7303b89542b86f10e9d3dcf734f62f34",
   "name": "Squirrel jump",
   "bitmapResolution": 1,
-  "md5ext": "58de561db04b08496109fe1b8789a8ce.svg",
+  "md5ext": "7303b89542b86f10e9d3dcf734f62f34.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -564,10 +564,10 @@
   ]
  },
  {
-  "assetId": "d8e18f3d68876914517d44e03f27ebdf",
+  "assetId": "398313cbd47ea9a0be94e48a8a01d6f5",
   "name": "Squirrel happy",
   "bitmapResolution": 1,
-  "md5ext": "d8e18f3d68876914517d44e03f27ebdf.svg",
+  "md5ext": "398313cbd47ea9a0be94e48a8a01d6f5.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -576,10 +576,10 @@
   ]
  },
  {
-  "assetId": "4e4c42ddd3b0e86bf1a8f51e28986969",
+  "assetId": "b04092237c670b4c10cf07cdadfd8f0b",
   "name": "Duck a",
   "bitmapResolution": 1,
-  "md5ext": "4e4c42ddd3b0e86bf1a8f51e28986969.svg",
+  "md5ext": "b04092237c670b4c10cf07cdadfd8f0b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -588,10 +588,10 @@
   ]
  },
  {
-  "assetId": "323f273e6b2902b0eb2dee094f7a823a",
+  "assetId": "77e51ac3dfb33fac07a9ccdb9412107d",
   "name": "Duck b",
   "bitmapResolution": 1,
-  "md5ext": "323f273e6b2902b0eb2dee094f7a823a.svg",
+  "md5ext": "77e51ac3dfb33fac07a9ccdb9412107d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -600,10 +600,10 @@
   ]
  },
  {
-  "assetId": "cfe25665edf52aff0c8e05f038abca1e",
+  "assetId": "bb90f31c5221e657884ffe6dd333f844",
   "name": "Duck jump",
   "bitmapResolution": 1,
-  "md5ext": "cfe25665edf52aff0c8e05f038abca1e.svg",
+  "md5ext": "bb90f31c5221e657884ffe6dd333f844.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -612,10 +612,10 @@
   ]
  },
  {
-  "assetId": "23ce34d5714079de6aa859167205d4d8",
+  "assetId": "c70a707ad55c55e4a58321332470a8d2",
   "name": "Duck happy",
   "bitmapResolution": 1,
-  "md5ext": "23ce34d5714079de6aa859167205d4d8.svg",
+  "md5ext": "c70a707ad55c55e4a58321332470a8d2.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -624,10 +624,10 @@
   ]
  },
  {
-  "assetId": "2962e5e0e663a9c3ee0d7f4e3d1170aa",
+  "assetId": "771b377980a0daa5d89c9b8c4d19df11",
   "name": "Wolf a",
   "bitmapResolution": 1,
-  "md5ext": "2962e5e0e663a9c3ee0d7f4e3d1170aa.svg",
+  "md5ext": "771b377980a0daa5d89c9b8c4d19df11.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -636,10 +636,10 @@
   ]
  },
  {
-  "assetId": "a9a5bb3a22a6255dbbe389bc93f9a803",
+  "assetId": "3da7dc1853bd8cb0f3346eeebcd8dfa5",
   "name": "Wolf b",
   "bitmapResolution": 1,
-  "md5ext": "a9a5bb3a22a6255dbbe389bc93f9a803.svg",
+  "md5ext": "3da7dc1853bd8cb0f3346eeebcd8dfa5.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -648,10 +648,10 @@
   ]
  },
  {
-  "assetId": "c22daf69e5b27d1bff6fda4f03b0d808",
+  "assetId": "e26d06171d6bcd26a985d5be91a48742",
   "name": "Wolf jump",
   "bitmapResolution": 1,
-  "md5ext": "c22daf69e5b27d1bff6fda4f03b0d808.svg",
+  "md5ext": "e26d06171d6bcd26a985d5be91a48742.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -660,10 +660,10 @@
   ]
  },
  {
-  "assetId": "fcb93305cb42d2d2a7ee60c2dc24e35d",
+  "assetId": "904ae3273522ff1f7475a1c31c655e01",
   "name": "Wolf happy",
   "bitmapResolution": 1,
-  "md5ext": "fcb93305cb42d2d2a7ee60c2dc24e35d.svg",
+  "md5ext": "904ae3273522ff1f7475a1c31c655e01.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 58,
@@ -672,10 +672,10 @@
   ]
  },
  {
-  "assetId": "bd8177ea5b26298e2e20e214e41c2681",
+  "assetId": "4764107ed46a9eb92bced94b6369fdb7",
   "name": "Firefly glow",
   "bitmapResolution": 1,
-  "md5ext": "bd8177ea5b26298e2e20e214e41c2681.svg",
+  "md5ext": "4764107ed46a9eb92bced94b6369fdb7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 32,
   "rotationCenterY": 30,
@@ -684,10 +684,10 @@
   ]
  },
  {
-  "assetId": "ab9ae471c28f520ed11511acce68baee",
+  "assetId": "bc91b10dae1a5e1ea3af8edb612b6c01",
   "name": "Firefly dim",
   "bitmapResolution": 1,
-  "md5ext": "ab9ae471c28f520ed11511acce68baee.svg",
+  "md5ext": "bc91b10dae1a5e1ea3af8edb612b6c01.svg",
   "dataFormat": "svg",
   "rotationCenterX": 32,
   "rotationCenterY": 30,
@@ -696,10 +696,10 @@
   ]
  },
  {
-  "assetId": "7a43bcfe7a35561894e892452d646744",
+  "assetId": "f6a51b518d32c086c906adf24a210a9d",
   "name": "Firefly glow low",
   "bitmapResolution": 1,
-  "md5ext": "7a43bcfe7a35561894e892452d646744.svg",
+  "md5ext": "f6a51b518d32c086c906adf24a210a9d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 32,
   "rotationCenterY": 30,
@@ -708,10 +708,10 @@
   ]
  },
  {
-  "assetId": "4ccfcde06851911fbc89ddc5debdd8e0",
+  "assetId": "242f7c143945b663e401cd5b1c0089cc",
   "name": "Bat up",
   "bitmapResolution": 1,
-  "md5ext": "4ccfcde06851911fbc89ddc5debdd8e0.svg",
+  "md5ext": "242f7c143945b663e401cd5b1c0089cc.svg",
   "dataFormat": "svg",
   "rotationCenterX": 55,
   "rotationCenterY": 30,
@@ -720,10 +720,10 @@
   ]
  },
  {
-  "assetId": "e88f0aea8b9414c360e086fc4f615de2",
+  "assetId": "5697cad350573ca4c162cb6d514869c2",
   "name": "Bat down",
   "bitmapResolution": 1,
-  "md5ext": "e88f0aea8b9414c360e086fc4f615de2.svg",
+  "md5ext": "5697cad350573ca4c162cb6d514869c2.svg",
   "dataFormat": "svg",
   "rotationCenterX": 55,
   "rotationCenterY": 30,
@@ -732,10 +732,10 @@
   ]
  },
  {
-  "assetId": "cd9be721bbc410b46bd58f4c0c44cb05",
+  "assetId": "59922b38cf785dfd1949cce5d716aa28",
   "name": "Fish a",
   "bitmapResolution": 1,
-  "md5ext": "cd9be721bbc410b46bd58f4c0c44cb05.svg",
+  "md5ext": "59922b38cf785dfd1949cce5d716aa28.svg",
   "dataFormat": "svg",
   "rotationCenterX": 42,
   "rotationCenterY": 26,
@@ -744,10 +744,10 @@
   ]
  },
  {
-  "assetId": "20879db6ee692dc110471e5b61bc7def",
+  "assetId": "87aefb617b31a0070338b763f57905b0",
   "name": "Fish b",
   "bitmapResolution": 1,
-  "md5ext": "20879db6ee692dc110471e5b61bc7def.svg",
+  "md5ext": "87aefb617b31a0070338b763f57905b0.svg",
   "dataFormat": "svg",
   "rotationCenterX": 42,
   "rotationCenterY": 26,
@@ -756,10 +756,10 @@
   ]
  },
  {
-  "assetId": "e80e4a269536c52c76f0e435af073c3d",
+  "assetId": "df193b24462099f3804909c3513ab14a",
   "name": "Fish blue",
   "bitmapResolution": 1,
-  "md5ext": "e80e4a269536c52c76f0e435af073c3d.svg",
+  "md5ext": "df193b24462099f3804909c3513ab14a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 42,
   "rotationCenterY": 26,
@@ -768,10 +768,10 @@
   ]
  },
  {
-  "assetId": "3a0cc6ae8249df7b624a845376762ff5",
+  "assetId": "360100ebd05eaa7f7ac6a919d8009f57",
   "name": "Butterfly open",
   "bitmapResolution": 1,
-  "md5ext": "3a0cc6ae8249df7b624a845376762ff5.svg",
+  "md5ext": "360100ebd05eaa7f7ac6a919d8009f57.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 35,
@@ -780,10 +780,10 @@
   ]
  },
  {
-  "assetId": "59a29eeffcd9f059fce0a44763eb6037",
+  "assetId": "ce109a1c14eecf6f30efab8e860adc2f",
   "name": "Butterfly closing",
   "bitmapResolution": 1,
-  "md5ext": "59a29eeffcd9f059fce0a44763eb6037.svg",
+  "md5ext": "ce109a1c14eecf6f30efab8e860adc2f.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 35,
@@ -792,10 +792,10 @@
   ]
  },
  {
-  "assetId": "7904394e1b7b27e1e535ea2f202b358b",
+  "assetId": "4e9afd8bb16c61061dc8173c9553876f",
   "name": "Campfire one",
   "bitmapResolution": 1,
-  "md5ext": "7904394e1b7b27e1e535ea2f202b358b.svg",
+  "md5ext": "4e9afd8bb16c61061dc8173c9553876f.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 50,
@@ -804,10 +804,10 @@
   ]
  },
  {
-  "assetId": "befc8d697aec4bd3f6d2848d31b8fc05",
+  "assetId": "af6ba41e2a85c1f4ee3e7a5942ea75b0",
   "name": "Campfire two",
   "bitmapResolution": 1,
-  "md5ext": "befc8d697aec4bd3f6d2848d31b8fc05.svg",
+  "md5ext": "af6ba41e2a85c1f4ee3e7a5942ea75b0.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 50,
@@ -816,10 +816,10 @@
   ]
  },
  {
-  "assetId": "bd8161c91d53488304ace4ce458f5c17",
+  "assetId": "ac65c13f57f7fd0fa58ed789df86dd3d",
   "name": "Campfire three",
   "bitmapResolution": 1,
-  "md5ext": "bd8161c91d53488304ace4ce458f5c17.svg",
+  "md5ext": "ac65c13f57f7fd0fa58ed789df86dd3d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 50,
@@ -828,10 +828,10 @@
   ]
  },
  {
-  "assetId": "a693b00ee26a3d0cf8a9c7db382d0e82",
+  "assetId": "0a686a9084490556e45dc2f4730ff043",
   "name": "Campfire out",
   "bitmapResolution": 1,
-  "md5ext": "a693b00ee26a3d0cf8a9c7db382d0e82.svg",
+  "md5ext": "0a686a9084490556e45dc2f4730ff043.svg",
   "dataFormat": "svg",
   "rotationCenterX": 50,
   "rotationCenterY": 50,
@@ -840,10 +840,10 @@
   ]
  },
  {
-  "assetId": "e805139990991cd4b1cd2b8553659841",
+  "assetId": "6805646b68365202452dcef5b828f113",
   "name": "Tent closed",
   "bitmapResolution": 1,
-  "md5ext": "e805139990991cd4b1cd2b8553659841.svg",
+  "md5ext": "6805646b68365202452dcef5b828f113.svg",
   "dataFormat": "svg",
   "rotationCenterX": 65,
   "rotationCenterY": 50,
@@ -852,10 +852,10 @@
   ]
  },
  {
-  "assetId": "c2978c27ec787a92014b75edbffc6175",
+  "assetId": "fc3398c384d94ee8973f616921be85f7",
   "name": "Tent open",
   "bitmapResolution": 1,
-  "md5ext": "c2978c27ec787a92014b75edbffc6175.svg",
+  "md5ext": "fc3398c384d94ee8973f616921be85f7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 65,
   "rotationCenterY": 50,
@@ -864,10 +864,10 @@
   ]
  },
  {
-  "assetId": "670b77ea0b343b4500146f60bcdbf6d7",
+  "assetId": "b21859105ce7ab664f120784ddd55d47",
   "name": "Marshmallow white",
   "bitmapResolution": 1,
-  "md5ext": "670b77ea0b343b4500146f60bcdbf6d7.svg",
+  "md5ext": "b21859105ce7ab664f120784ddd55d47.svg",
   "dataFormat": "svg",
   "rotationCenterX": 24,
   "rotationCenterY": 24,
@@ -877,10 +877,10 @@
   ]
  },
  {
-  "assetId": "b5c035b25a8fd51265301ca22404ad7c",
+  "assetId": "cc6f61d177586b475bdd664a4c6642d5",
   "name": "Marshmallow toasted",
   "bitmapResolution": 1,
-  "md5ext": "b5c035b25a8fd51265301ca22404ad7c.svg",
+  "md5ext": "cc6f61d177586b475bdd664a4c6642d5.svg",
   "dataFormat": "svg",
   "rotationCenterX": 24,
   "rotationCenterY": 24,
@@ -890,10 +890,10 @@
   ]
  },
  {
-  "assetId": "7805062edcde39cba9c15f9f8ccddd32",
+  "assetId": "a420e8a097fcdb32d4e2c9bf30b553f8",
   "name": "Acorn brown",
   "bitmapResolution": 1,
-  "md5ext": "7805062edcde39cba9c15f9f8ccddd32.svg",
+  "md5ext": "a420e8a097fcdb32d4e2c9bf30b553f8.svg",
   "dataFormat": "svg",
   "rotationCenterX": 24,
   "rotationCenterY": 28,
@@ -902,10 +902,10 @@
   ]
  },
  {
-  "assetId": "ebcfbe2e91703767ac33c111b8577b64",
+  "assetId": "1d8d4d5295942bb4ed948a1896af9d45",
   "name": "Acorn golden",
   "bitmapResolution": 1,
-  "md5ext": "ebcfbe2e91703767ac33c111b8577b64.svg",
+  "md5ext": "1d8d4d5295942bb4ed948a1896af9d45.svg",
   "dataFormat": "svg",
   "rotationCenterX": 24,
   "rotationCenterY": 28,
@@ -914,10 +914,10 @@
   ]
  },
  {
-  "assetId": "1a3a93dbafb0a9fd5448b4c3a1d4ef74",
+  "assetId": "ebc9deb74ca57c0e835e53f495fd5d72",
   "name": "Star big",
   "bitmapResolution": 1,
-  "md5ext": "1a3a93dbafb0a9fd5448b4c3a1d4ef74.svg",
+  "md5ext": "ebc9deb74ca57c0e835e53f495fd5d72.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -926,10 +926,10 @@
   ]
  },
  {
-  "assetId": "6590607512b403a88ef0e3a8c6be4046",
+  "assetId": "58c712e31a858f6f51212c91db398f63",
   "name": "Star small",
   "bitmapResolution": 1,
-  "md5ext": "6590607512b403a88ef0e3a8c6be4046.svg",
+  "md5ext": "58c712e31a858f6f51212c91db398f63.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -938,10 +938,10 @@
   ]
  },
  {
-  "assetId": "3d2c8992df90d566c261a7b94c5a4cde",
+  "assetId": "2f2dfe4618010fcfb1c32d212a9807ba",
   "name": "Moon full",
   "bitmapResolution": 1,
-  "md5ext": "3d2c8992df90d566c261a7b94c5a4cde.svg",
+  "md5ext": "2f2dfe4618010fcfb1c32d212a9807ba.svg",
   "dataFormat": "svg",
   "rotationCenterX": 35,
   "rotationCenterY": 35,
@@ -950,10 +950,10 @@
   ]
  },
  {
-  "assetId": "26a03f4017f21423a604c8e87344b697",
+  "assetId": "07892306976d8106d8435ed6aeaffb4e",
   "name": "Moon crescent",
   "bitmapResolution": 1,
-  "md5ext": "26a03f4017f21423a604c8e87344b697.svg",
+  "md5ext": "07892306976d8106d8435ed6aeaffb4e.svg",
   "dataFormat": "svg",
   "rotationCenterX": 35,
   "rotationCenterY": 35,
@@ -962,10 +962,10 @@
   ]
  },
  {
-  "assetId": "1203ce3ef5436e7ebac84d2c5aa84047",
+  "assetId": "fa769a3a23ab9be3f8a57acbfbf8f360",
   "name": "Sun a",
   "bitmapResolution": 1,
-  "md5ext": "1203ce3ef5436e7ebac84d2c5aa84047.svg",
+  "md5ext": "fa769a3a23ab9be3f8a57acbfbf8f360.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 45,
@@ -974,10 +974,10 @@
   ]
  },
  {
-  "assetId": "1cf437042fd0f68a26e86ac5f8f47451",
+  "assetId": "8ba272769641884fb7d15232f5a043aa",
   "name": "Sun b",
   "bitmapResolution": 1,
-  "md5ext": "1cf437042fd0f68a26e86ac5f8f47451.svg",
+  "md5ext": "8ba272769641884fb7d15232f5a043aa.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 45,
@@ -986,10 +986,10 @@
   ]
  },
  {
-  "assetId": "c74b664adb292bf4c58d59ab4d6d9c05",
+  "assetId": "4157029a2ccf939a2868826a220bc10e",
   "name": "Cloud white",
   "bitmapResolution": 1,
-  "md5ext": "c74b664adb292bf4c58d59ab4d6d9c05.svg",
+  "md5ext": "4157029a2ccf939a2868826a220bc10e.svg",
   "dataFormat": "svg",
   "rotationCenterX": 54,
   "rotationCenterY": 32,
@@ -998,10 +998,10 @@
   ]
  },
  {
-  "assetId": "130f4d7833fa9685249405df11007b8c",
+  "assetId": "de031c5436f9f01ccd731f52971905c0",
   "name": "Cloud storm",
   "bitmapResolution": 1,
-  "md5ext": "130f4d7833fa9685249405df11007b8c.svg",
+  "md5ext": "de031c5436f9f01ccd731f52971905c0.svg",
   "dataFormat": "svg",
   "rotationCenterX": 54,
   "rotationCenterY": 32,
@@ -1010,10 +1010,10 @@
   ]
  },
  {
-  "assetId": "e5a8a34f1b4730007598723f316c7b98",
+  "assetId": "3301d7b58192eef778d9f41823e564f5",
   "name": "Pine Tree a",
   "bitmapResolution": 1,
-  "md5ext": "e5a8a34f1b4730007598723f316c7b98.svg",
+  "md5ext": "3301d7b58192eef778d9f41823e564f5.svg",
   "dataFormat": "svg",
   "rotationCenterX": 52,
   "rotationCenterY": 61,
@@ -1022,10 +1022,10 @@
   ]
  },
  {
-  "assetId": "d9bde33f8a68366af00a83b6503e7a15",
+  "assetId": "67261524eb750d6eb23356278472f766",
   "name": "Pine Tree b",
   "bitmapResolution": 1,
-  "md5ext": "d9bde33f8a68366af00a83b6503e7a15.svg",
+  "md5ext": "67261524eb750d6eb23356278472f766.svg",
   "dataFormat": "svg",
   "rotationCenterX": 52,
   "rotationCenterY": 61,
@@ -1034,10 +1034,10 @@
   ]
  },
  {
-  "assetId": "69d1251ab5ca9b9424f1af7af9e19d13",
+  "assetId": "32a05cae9140ee1c35ea08b024517fad",
   "name": "Oak Tree summer",
   "bitmapResolution": 1,
-  "md5ext": "69d1251ab5ca9b9424f1af7af9e19d13.svg",
+  "md5ext": "32a05cae9140ee1c35ea08b024517fad.svg",
   "dataFormat": "svg",
   "rotationCenterX": 54,
   "rotationCenterY": 58,
@@ -1046,10 +1046,10 @@
   ]
  },
  {
-  "assetId": "8583aaaaacd5b9479c0dbdcdbeff8f2f",
+  "assetId": "f5577f5baa1c5332052602c37210ab6a",
   "name": "Oak Tree autumn",
   "bitmapResolution": 1,
-  "md5ext": "8583aaaaacd5b9479c0dbdcdbeff8f2f.svg",
+  "md5ext": "f5577f5baa1c5332052602c37210ab6a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 54,
   "rotationCenterY": 58,
@@ -1058,10 +1058,10 @@
   ]
  },
  {
-  "assetId": "b996f6e8a490a46a8e735a5ce1d840b9",
+  "assetId": "7aea9477d748e3951bd7d955107a34fa",
   "name": "Rock whole",
   "bitmapResolution": 1,
-  "md5ext": "b996f6e8a490a46a8e735a5ce1d840b9.svg",
+  "md5ext": "7aea9477d748e3951bd7d955107a34fa.svg",
   "dataFormat": "svg",
   "rotationCenterX": 40,
   "rotationCenterY": 28,
@@ -1070,10 +1070,10 @@
   ]
  },
  {
-  "assetId": "ee1f1a94dc02c11f733430e8d29de573",
+  "assetId": "eb102d230cbc35a13dbb63b4fe420bea",
   "name": "Rock broken",
   "bitmapResolution": 1,
-  "md5ext": "ee1f1a94dc02c11f733430e8d29de573.svg",
+  "md5ext": "eb102d230cbc35a13dbb63b4fe420bea.svg",
   "dataFormat": "svg",
   "rotationCenterX": 40,
   "rotationCenterY": 28,
@@ -1082,10 +1082,10 @@
   ]
  },
  {
-  "assetId": "5466140e7d09a93063ea6baac718e665",
+  "assetId": "ecc7a32f2877dc5090b86f72864d7532",
   "name": "Mushroom red",
   "bitmapResolution": 1,
-  "md5ext": "5466140e7d09a93063ea6baac718e665.svg",
+  "md5ext": "ecc7a32f2877dc5090b86f72864d7532.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1094,10 +1094,10 @@
   ]
  },
  {
-  "assetId": "707074a70df9660687c1fc5e35f49fee",
+  "assetId": "913a92668ea29c897aac7bd246a8aa27",
   "name": "Mushroom purple",
   "bitmapResolution": 1,
-  "md5ext": "707074a70df9660687c1fc5e35f49fee.svg",
+  "md5ext": "913a92668ea29c897aac7bd246a8aa27.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1106,10 +1106,10 @@
   ]
  },
  {
-  "assetId": "d43835350b6268cf2607da729f1c7ff4",
+  "assetId": "2b3f6b6b4463c2d3cb325eb47d37bc45",
   "name": "Flower pink",
   "bitmapResolution": 1,
-  "md5ext": "d43835350b6268cf2607da729f1c7ff4.svg",
+  "md5ext": "2b3f6b6b4463c2d3cb325eb47d37bc45.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 39,
@@ -1118,10 +1118,10 @@
   ]
  },
  {
-  "assetId": "daee6e315e6b8da3b48940cb4a9a93bc",
+  "assetId": "2c45b771fcf0c78137f593eb41e5499c",
   "name": "Flower blue",
   "bitmapResolution": 1,
-  "md5ext": "daee6e315e6b8da3b48940cb4a9a93bc.svg",
+  "md5ext": "2c45b771fcf0c78137f593eb41e5499c.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 39,
@@ -1130,10 +1130,10 @@
   ]
  },
  {
-  "assetId": "b1fe255b6173055faf6508ba657075a3",
+  "assetId": "b23a266d64bb92c36c84f944bbd98847",
   "name": "Backpack closed",
   "bitmapResolution": 1,
-  "md5ext": "b1fe255b6173055faf6508ba657075a3.svg",
+  "md5ext": "b23a266d64bb92c36c84f944bbd98847.svg",
   "dataFormat": "svg",
   "rotationCenterX": 42,
   "rotationCenterY": 43,
@@ -1142,10 +1142,10 @@
   ]
  },
  {
-  "assetId": "19707808b067c1ddc45ade1ee19c1ed4",
+  "assetId": "2e6afd6f52530281373d2d38abb6954e",
   "name": "Backpack open",
   "bitmapResolution": 1,
-  "md5ext": "19707808b067c1ddc45ade1ee19c1ed4.svg",
+  "md5ext": "2e6afd6f52530281373d2d38abb6954e.svg",
   "dataFormat": "svg",
   "rotationCenterX": 42,
   "rotationCenterY": 43,
@@ -1154,10 +1154,10 @@
   ]
  },
  {
-  "assetId": "79997de559556c838baec16117cdd935",
+  "assetId": "e787f1e288c9d59dc99edd4e78b8e0e4",
   "name": "Lantern off",
   "bitmapResolution": 1,
-  "md5ext": "79997de559556c838baec16117cdd935.svg",
+  "md5ext": "e787f1e288c9d59dc99edd4e78b8e0e4.svg",
   "dataFormat": "svg",
   "rotationCenterX": 32,
   "rotationCenterY": 38,
@@ -1166,10 +1166,10 @@
   ]
  },
  {
-  "assetId": "13fb2d6a8908d50299cd258ca9a364bf",
+  "assetId": "d12d06966420e9cdd06da2bb370d68c7",
   "name": "Lantern on",
   "bitmapResolution": 1,
-  "md5ext": "13fb2d6a8908d50299cd258ca9a364bf.svg",
+  "md5ext": "d12d06966420e9cdd06da2bb370d68c7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 32,
   "rotationCenterY": 38,
@@ -1178,10 +1178,10 @@
   ]
  },
  {
-  "assetId": "2a9b2da3a9388128099c1364770b83e1",
+  "assetId": "44672e2b45711a728df800c72ff63c04",
   "name": "Chest closed",
   "bitmapResolution": 1,
-  "md5ext": "2a9b2da3a9388128099c1364770b83e1.svg",
+  "md5ext": "44672e2b45711a728df800c72ff63c04.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 39,
@@ -1190,10 +1190,10 @@
   ]
  },
  {
-  "assetId": "56da740a2a87109cbba670202cc11236",
+  "assetId": "27fe9d3c939497222efc177621d985cb",
   "name": "Chest open",
   "bitmapResolution": 1,
-  "md5ext": "56da740a2a87109cbba670202cc11236.svg",
+  "md5ext": "27fe9d3c939497222efc177621d985cb.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 39,
@@ -1202,10 +1202,10 @@
   ]
  },
  {
-  "assetId": "ba338a9220b307306ca11a2bc5da154f",
+  "assetId": "11c17ad3e8d593a3be5ee31302c89055",
   "name": "Key gold",
   "bitmapResolution": 1,
-  "md5ext": "ba338a9220b307306ca11a2bc5da154f.svg",
+  "md5ext": "11c17ad3e8d593a3be5ee31302c89055.svg",
   "dataFormat": "svg",
   "rotationCenterX": 36,
   "rotationCenterY": 20,
@@ -1214,10 +1214,10 @@
   ]
  },
  {
-  "assetId": "2e86c5c09e6d362f3cf5de3689158157",
+  "assetId": "462480650dd0a0ce8e1a3e5d7ee91c4a",
   "name": "Key silver",
   "bitmapResolution": 1,
-  "md5ext": "2e86c5c09e6d362f3cf5de3689158157.svg",
+  "md5ext": "462480650dd0a0ce8e1a3e5d7ee91c4a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 36,
   "rotationCenterY": 20,
@@ -1226,10 +1226,10 @@
   ]
  },
  {
-  "assetId": "53a4a0c1da9c595b263e44d749001e92",
+  "assetId": "3b1deb14219a41c57e19bc3dcabe4281",
   "name": "Door closed",
   "bitmapResolution": 1,
-  "md5ext": "53a4a0c1da9c595b263e44d749001e92.svg",
+  "md5ext": "3b1deb14219a41c57e19bc3dcabe4281.svg",
   "dataFormat": "svg",
   "rotationCenterX": 35,
   "rotationCenterY": 52,
@@ -1238,10 +1238,10 @@
   ]
  },
  {
-  "assetId": "3a1ceb85fade6d8b38ae3d09eddb196c",
+  "assetId": "b4a7da9572e746f3ded59b1bd0e663eb",
   "name": "Door open",
   "bitmapResolution": 1,
-  "md5ext": "3a1ceb85fade6d8b38ae3d09eddb196c.svg",
+  "md5ext": "b4a7da9572e746f3ded59b1bd0e663eb.svg",
   "dataFormat": "svg",
   "rotationCenterX": 35,
   "rotationCenterY": 52,
@@ -1250,10 +1250,10 @@
   ]
  },
  {
-  "assetId": "7f4a7ffaae086e7f679a35a392515eb5",
+  "assetId": "1d3577ec7c08b32b9c8d1b6588bc4bd2",
   "name": "Flag a",
   "bitmapResolution": 1,
-  "md5ext": "7f4a7ffaae086e7f679a35a392515eb5.svg",
+  "md5ext": "1d3577ec7c08b32b9c8d1b6588bc4bd2.svg",
   "dataFormat": "svg",
   "rotationCenterX": 34,
   "rotationCenterY": 51,
@@ -1262,10 +1262,10 @@
   ]
  },
  {
-  "assetId": "037843b6e39fe0d37818c40f333a6e45",
+  "assetId": "ea1fe99641257df071ced3e5c53fab50",
   "name": "Flag b",
   "bitmapResolution": 1,
-  "md5ext": "037843b6e39fe0d37818c40f333a6e45.svg",
+  "md5ext": "ea1fe99641257df071ced3e5c53fab50.svg",
   "dataFormat": "svg",
   "rotationCenterX": 34,
   "rotationCenterY": 51,
@@ -1274,10 +1274,10 @@
   ]
  },
  {
-  "assetId": "a31a4e5ef6ca1f0f2cac1a4b687b1218",
+  "assetId": "1c343b5568fa2168dfa47c3d9bda34a1",
   "name": "Platform grass",
   "bitmapResolution": 1,
-  "md5ext": "a31a4e5ef6ca1f0f2cac1a4b687b1218.svg",
+  "md5ext": "1c343b5568fa2168dfa47c3d9bda34a1.svg",
   "dataFormat": "svg",
   "rotationCenterX": 70,
   "rotationCenterY": 17,
@@ -1286,10 +1286,10 @@
   ]
  },
  {
-  "assetId": "a89e01cb3119dcee2f86d0877151034d",
+  "assetId": "28fb07c0fe77b46889d6c0354c0d30d5",
   "name": "Platform snow",
   "bitmapResolution": 1,
-  "md5ext": "a89e01cb3119dcee2f86d0877151034d.svg",
+  "md5ext": "28fb07c0fe77b46889d6c0354c0d30d5.svg",
   "dataFormat": "svg",
   "rotationCenterX": 70,
   "rotationCenterY": 17,
@@ -1298,10 +1298,10 @@
   ]
  },
  {
-  "assetId": "6121336806959f6d55067e97a929b85b",
+  "assetId": "a5f58bf4a059a95e97c66e8628eef897",
   "name": "Ground grass",
   "bitmapResolution": 1,
-  "md5ext": "6121336806959f6d55067e97a929b85b.svg",
+  "md5ext": "a5f58bf4a059a95e97c66e8628eef897.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 22,
@@ -1310,10 +1310,10 @@
   ]
  },
  {
-  "assetId": "9b7eace7872de72b9104edbd18c28a8e",
+  "assetId": "88d3fa93728a1939e853c8437820f239",
   "name": "Ground snow",
   "bitmapResolution": 1,
-  "md5ext": "9b7eace7872de72b9104edbd18c28a8e.svg",
+  "md5ext": "88d3fa93728a1939e853c8437820f239.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 22,
@@ -1322,10 +1322,10 @@
   ]
  },
  {
-  "assetId": "e6f38c1c16ee144b094b7dd043500662",
+  "assetId": "3b4698347b031c525b69360c2a2c145e",
   "name": "Wall stone",
   "bitmapResolution": 1,
-  "md5ext": "e6f38c1c16ee144b094b7dd043500662.svg",
+  "md5ext": "3b4698347b031c525b69360c2a2c145e.svg",
   "dataFormat": "svg",
   "rotationCenterX": 17,
   "rotationCenterY": 70,
@@ -1334,10 +1334,10 @@
   ]
  },
  {
-  "assetId": "0a043ecb9865c9bb9dd5cb5a94afcb6d",
+  "assetId": "b3826ce7ef83308a70fd644d340c8d1d",
   "name": "Wall wood",
   "bitmapResolution": 1,
-  "md5ext": "0a043ecb9865c9bb9dd5cb5a94afcb6d.svg",
+  "md5ext": "b3826ce7ef83308a70fd644d340c8d1d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 17,
   "rotationCenterY": 70,
@@ -1346,10 +1346,10 @@
   ]
  },
  {
-  "assetId": "3f82273eb32a8f42640e2dd5bcb674a3",
+  "assetId": "a5c9e4c2afd382000ef9d81432412362",
   "name": "Lava a",
   "bitmapResolution": 1,
-  "md5ext": "3f82273eb32a8f42640e2dd5bcb674a3.svg",
+  "md5ext": "a5c9e4c2afd382000ef9d81432412362.svg",
   "dataFormat": "svg",
   "rotationCenterX": 66,
   "rotationCenterY": 17,
@@ -1358,10 +1358,10 @@
   ]
  },
  {
-  "assetId": "8e75e337629e20ddc3f9d5aae9a2d2a5",
+  "assetId": "fdbde6a9be1ae59dd6b0aa1de5f9dfef",
   "name": "Lava b",
   "bitmapResolution": 1,
-  "md5ext": "8e75e337629e20ddc3f9d5aae9a2d2a5.svg",
+  "md5ext": "fdbde6a9be1ae59dd6b0aa1de5f9dfef.svg",
   "dataFormat": "svg",
   "rotationCenterX": 66,
   "rotationCenterY": 17,
@@ -1370,10 +1370,10 @@
   ]
  },
  {
-  "assetId": "5da704b7bebdcdf56c64c7a7baee6cea",
+  "assetId": "293f6fb300730b75a4c47fd64388b7d7",
   "name": "Ball orange",
   "bitmapResolution": 1,
-  "md5ext": "5da704b7bebdcdf56c64c7a7baee6cea.svg",
+  "md5ext": "293f6fb300730b75a4c47fd64388b7d7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 25,
   "rotationCenterY": 25,
@@ -1382,10 +1382,10 @@
   ]
  },
  {
-  "assetId": "049c3037892b8bc9c8aa2f6b58c2008a",
+  "assetId": "d26ad5b884a1cb53831919f4734da228",
   "name": "Ball blue",
   "bitmapResolution": 1,
-  "md5ext": "049c3037892b8bc9c8aa2f6b58c2008a.svg",
+  "md5ext": "d26ad5b884a1cb53831919f4734da228.svg",
   "dataFormat": "svg",
   "rotationCenterX": 25,
   "rotationCenterY": 25,
@@ -1394,10 +1394,10 @@
   ]
  },
  {
-  "assetId": "ccd2748f0db34c92148baa1c294f0d8c",
+  "assetId": "9605afdce3d3cc7197164844b97ed923",
   "name": "Paddle green",
   "bitmapResolution": 1,
-  "md5ext": "ccd2748f0db34c92148baa1c294f0d8c.svg",
+  "md5ext": "9605afdce3d3cc7197164844b97ed923.svg",
   "dataFormat": "svg",
   "rotationCenterX": 55,
   "rotationCenterY": 12,
@@ -1406,10 +1406,10 @@
   ]
  },
  {
-  "assetId": "9666500a68e3e797f6da53ade4172b1b",
+  "assetId": "f2b311e9956488e9a030bce94f9d294a",
   "name": "Paddle orange",
   "bitmapResolution": 1,
-  "md5ext": "9666500a68e3e797f6da53ade4172b1b.svg",
+  "md5ext": "f2b311e9956488e9a030bce94f9d294a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 55,
   "rotationCenterY": 12,
@@ -1418,10 +1418,10 @@
   ]
  },
  {
-  "assetId": "cf66ca44307015b9de381f3fa9f95dce",
+  "assetId": "3492ed59bba915ce5592441f7f85ef46",
   "name": "Basket a",
   "bitmapResolution": 1,
-  "md5ext": "cf66ca44307015b9de381f3fa9f95dce.svg",
+  "md5ext": "3492ed59bba915ce5592441f7f85ef46.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 32,
@@ -1430,10 +1430,10 @@
   ]
  },
  {
-  "assetId": "cebdbe87ae56675807c0c6bf1a7307fd",
+  "assetId": "193f2735a1561d60f508e5b4dfb25230",
   "name": "Basket b",
   "bitmapResolution": 1,
-  "md5ext": "cebdbe87ae56675807c0c6bf1a7307fd.svg",
+  "md5ext": "193f2735a1561d60f508e5b4dfb25230.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 32,
@@ -1442,10 +1442,10 @@
   ]
  },
  {
-  "assetId": "02b51bb9a9cc7b58813daa54763d76d3",
+  "assetId": "8da6b0d3460d81359f8dd2842b1d60e1",
   "name": "Rocket still",
   "bitmapResolution": 1,
-  "md5ext": "02b51bb9a9cc7b58813daa54763d76d3.svg",
+  "md5ext": "8da6b0d3460d81359f8dd2842b1d60e1.svg",
   "dataFormat": "svg",
   "rotationCenterX": 35,
   "rotationCenterY": 45,
@@ -1454,10 +1454,10 @@
   ]
  },
  {
-  "assetId": "adddf8f66ce2a787ae947cadd21d32b2",
+  "assetId": "3a85be0fb095cfbf95df7880754273a8",
   "name": "Rocket flying",
   "bitmapResolution": 1,
-  "md5ext": "adddf8f66ce2a787ae947cadd21d32b2.svg",
+  "md5ext": "3a85be0fb095cfbf95df7880754273a8.svg",
   "dataFormat": "svg",
   "rotationCenterX": 35,
   "rotationCenterY": 45,
@@ -1466,10 +1466,10 @@
   ]
  },
  {
-  "assetId": "07b9c383fd5358b204ce06e11b3161a3",
+  "assetId": "d8bf91d880abb62176f2931ad8bc3646",
   "name": "Spark gold",
   "bitmapResolution": 1,
-  "md5ext": "07b9c383fd5358b204ce06e11b3161a3.svg",
+  "md5ext": "d8bf91d880abb62176f2931ad8bc3646.svg",
   "dataFormat": "svg",
   "rotationCenterX": 10,
   "rotationCenterY": 16,
@@ -1478,10 +1478,10 @@
   ]
  },
  {
-  "assetId": "9088079919c51c69b28cbf6b54a6b831",
+  "assetId": "a8ed496d6baea0aa5ca1000a8a8b29b8",
   "name": "Spark blue",
   "bitmapResolution": 1,
-  "md5ext": "9088079919c51c69b28cbf6b54a6b831.svg",
+  "md5ext": "a8ed496d6baea0aa5ca1000a8a8b29b8.svg",
   "dataFormat": "svg",
   "rotationCenterX": 10,
   "rotationCenterY": 16,
@@ -1490,10 +1490,10 @@
   ]
  },
  {
-  "assetId": "7094678e1a00c96a147ff922895a73fc",
+  "assetId": "fa1b381237d72455665c6ac196420fbe",
   "name": "Particle gold",
   "bitmapResolution": 1,
-  "md5ext": "7094678e1a00c96a147ff922895a73fc.svg",
+  "md5ext": "fa1b381237d72455665c6ac196420fbe.svg",
   "dataFormat": "svg",
   "rotationCenterX": 8,
   "rotationCenterY": 8,
@@ -1502,10 +1502,10 @@
   ]
  },
  {
-  "assetId": "e2db0a15a2cd5b5032d5f3abfa255ee6",
+  "assetId": "65c2c0412debc6e28bb8ac0bbbc95eaf",
   "name": "Particle orange",
   "bitmapResolution": 1,
-  "md5ext": "e2db0a15a2cd5b5032d5f3abfa255ee6.svg",
+  "md5ext": "65c2c0412debc6e28bb8ac0bbbc95eaf.svg",
   "dataFormat": "svg",
   "rotationCenterX": 8,
   "rotationCenterY": 8,
@@ -1514,10 +1514,10 @@
   ]
  },
  {
-  "assetId": "8e01fa45c595d51b8a2ce228d3ba4288",
+  "assetId": "f64468a06be346803375627b03a225d1",
   "name": "Heart full",
   "bitmapResolution": 1,
-  "md5ext": "8e01fa45c595d51b8a2ce228d3ba4288.svg",
+  "md5ext": "f64468a06be346803375627b03a225d1.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 29,
@@ -1526,10 +1526,10 @@
   ]
  },
  {
-  "assetId": "d3616677aee1b025da76d9e32d31f0b3",
+  "assetId": "ec9c04a4294cb9d74d39dd19f663f08f",
   "name": "Heart empty",
   "bitmapResolution": 1,
-  "md5ext": "d3616677aee1b025da76d9e32d31f0b3.svg",
+  "md5ext": "ec9c04a4294cb9d74d39dd19f663f08f.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 29,
@@ -1538,10 +1538,10 @@
   ]
  },
  {
-  "assetId": "8abcaee924ea5c090a61d64e9dc15159",
+  "assetId": "78e4947aa970c1c692d23d3854c951cb",
   "name": "Ghost a",
   "bitmapResolution": 1,
-  "md5ext": "8abcaee924ea5c090a61d64e9dc15159.svg",
+  "md5ext": "78e4947aa970c1c692d23d3854c951cb.svg",
   "dataFormat": "svg",
   "rotationCenterX": 38,
   "rotationCenterY": 42,
@@ -1550,10 +1550,10 @@
   ]
  },
  {
-  "assetId": "e9d564058238659fb114b4da97d43eda",
+  "assetId": "70a86332f39028aaa7411ea239056c1e",
   "name": "Ghost b",
   "bitmapResolution": 1,
-  "md5ext": "e9d564058238659fb114b4da97d43eda.svg",
+  "md5ext": "70a86332f39028aaa7411ea239056c1e.svg",
   "dataFormat": "svg",
   "rotationCenterX": 38,
   "rotationCenterY": 42,
@@ -1562,10 +1562,10 @@
   ]
  },
  {
-  "assetId": "351ce10717baffdf1984cd4861ffaeda",
+  "assetId": "b5317809442175807abc9faa68314122",
   "name": "Drum still",
   "bitmapResolution": 1,
-  "md5ext": "351ce10717baffdf1984cd4861ffaeda.svg",
+  "md5ext": "b5317809442175807abc9faa68314122.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 37,
@@ -1574,10 +1574,10 @@
   ]
  },
  {
-  "assetId": "d67ce8e79f964179b7c573f2a4b2affb",
+  "assetId": "15c0006b665ae8af6381578fddbdeebf",
   "name": "Drum hit",
   "bitmapResolution": 1,
-  "md5ext": "d67ce8e79f964179b7c573f2a4b2affb.svg",
+  "md5ext": "15c0006b665ae8af6381578fddbdeebf.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 37,
@@ -1586,10 +1586,10 @@
   ]
  },
  {
-  "assetId": "9466a9c73669d1739ee04681cf7a9e6f",
+  "assetId": "23f0465ece3dd66ede6987ab892c301f",
   "name": "Guitar wood",
   "bitmapResolution": 1,
-  "md5ext": "9466a9c73669d1739ee04681cf7a9e6f.svg",
+  "md5ext": "23f0465ece3dd66ede6987ab892c301f.svg",
   "dataFormat": "svg",
   "rotationCenterX": 34,
   "rotationCenterY": 53,
@@ -1598,10 +1598,10 @@
   ]
  },
  {
-  "assetId": "440ec63b402999b06157e56869cfdb6c",
+  "assetId": "3a4f794b9a2da03d77ab74552b68810b",
   "name": "Guitar blue",
   "bitmapResolution": 1,
-  "md5ext": "440ec63b402999b06157e56869cfdb6c.svg",
+  "md5ext": "3a4f794b9a2da03d77ab74552b68810b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 34,
   "rotationCenterY": 53,
@@ -1610,10 +1610,10 @@
   ]
  },
  {
-  "assetId": "160037f36a2e85763d70cb0fbd1fd853",
+  "assetId": "c4bb27d146f4dd9e55736dabf653ee84",
   "name": "Piano Key up",
   "bitmapResolution": 1,
-  "md5ext": "160037f36a2e85763d70cb0fbd1fd853.svg",
+  "md5ext": "c4bb27d146f4dd9e55736dabf653ee84.svg",
   "dataFormat": "svg",
   "rotationCenterX": 23,
   "rotationCenterY": 50,
@@ -1622,10 +1622,10 @@
   ]
  },
  {
-  "assetId": "412e1065f868a2fa12d492c82b7bc33c",
+  "assetId": "dc060eac64b9effdced99432bc68ebe5",
   "name": "Piano Key down",
   "bitmapResolution": 1,
-  "md5ext": "412e1065f868a2fa12d492c82b7bc33c.svg",
+  "md5ext": "dc060eac64b9effdced99432bc68ebe5.svg",
   "dataFormat": "svg",
   "rotationCenterX": 23,
   "rotationCenterY": 50,
@@ -1634,10 +1634,10 @@
   ]
  },
  {
-  "assetId": "298c96b85cad657c1cfabecc9fb47000",
+  "assetId": "e0186f2c9ff46e8ba631bec6d9f5e5c0",
   "name": "Note dark",
   "bitmapResolution": 1,
-  "md5ext": "298c96b85cad657c1cfabecc9fb47000.svg",
+  "md5ext": "e0186f2c9ff46e8ba631bec6d9f5e5c0.svg",
   "dataFormat": "svg",
   "rotationCenterX": 27,
   "rotationCenterY": 32,
@@ -1646,10 +1646,10 @@
   ]
  },
  {
-  "assetId": "9e1c1c869df7f99b3ed2d75ab3019711",
+  "assetId": "ab385406c3e00b1ed876489f41a582a7",
   "name": "Note orange",
   "bitmapResolution": 1,
-  "md5ext": "9e1c1c869df7f99b3ed2d75ab3019711.svg",
+  "md5ext": "ab385406c3e00b1ed876489f41a582a7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 27,
   "rotationCenterY": 32,
@@ -1658,10 +1658,10 @@
   ]
  },
  {
-  "assetId": "bfdad05ad37c2acfc0e644fd69f5d1f1",
+  "assetId": "b31c7cdbbdf0bbac4e5a28025124527b",
   "name": "Pencil yellow",
   "bitmapResolution": 1,
-  "md5ext": "bfdad05ad37c2acfc0e644fd69f5d1f1.svg",
+  "md5ext": "b31c7cdbbdf0bbac4e5a28025124527b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 32,
   "rotationCenterY": 32,
@@ -1670,10 +1670,10 @@
   ]
  },
  {
-  "assetId": "57d4004c76ea8887d321042c788647ae",
+  "assetId": "c64fc513e3f92ca49185197a8e7bc2ad",
   "name": "Pencil blue",
   "bitmapResolution": 1,
-  "md5ext": "57d4004c76ea8887d321042c788647ae.svg",
+  "md5ext": "c64fc513e3f92ca49185197a8e7bc2ad.svg",
   "dataFormat": "svg",
   "rotationCenterX": 32,
   "rotationCenterY": 32,
@@ -1682,10 +1682,10 @@
   ]
  },
  {
-  "assetId": "07c247459924cc1c02b6dadde1583b13",
+  "assetId": "0b037e91b3d2394b69b3a482df69d8f3",
   "name": "Paint Dot orange",
   "bitmapResolution": 1,
-  "md5ext": "07c247459924cc1c02b6dadde1583b13.svg",
+  "md5ext": "0b037e91b3d2394b69b3a482df69d8f3.svg",
   "dataFormat": "svg",
   "rotationCenterX": 20,
   "rotationCenterY": 20,
@@ -1694,10 +1694,10 @@
   ]
  },
  {
-  "assetId": "2561db5b1d0fb26d9f116f846cda7bdf",
+  "assetId": "3f20555979ecfb94cec34fedbca4396a",
   "name": "Paint Dot blue",
   "bitmapResolution": 1,
-  "md5ext": "2561db5b1d0fb26d9f116f846cda7bdf.svg",
+  "md5ext": "3f20555979ecfb94cec34fedbca4396a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 20,
   "rotationCenterY": 20,
@@ -1706,10 +1706,10 @@
   ]
  },
  {
-  "assetId": "dfb7544b0f8a69cc60e0945e9545660d",
+  "assetId": "3072ccf185399c7943739bf40f30ed8a",
   "name": "Button play",
   "bitmapResolution": 1,
-  "md5ext": "dfb7544b0f8a69cc60e0945e9545660d.svg",
+  "md5ext": "3072ccf185399c7943739bf40f30ed8a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 65,
   "rotationCenterY": 26,
@@ -1718,10 +1718,10 @@
   ]
  },
  {
-  "assetId": "e09295050bfdc137f7e25abf063098a1",
+  "assetId": "ad9d8ad6872c670c1ee453afdc81501d",
   "name": "Button help",
   "bitmapResolution": 1,
-  "md5ext": "e09295050bfdc137f7e25abf063098a1.svg",
+  "md5ext": "ad9d8ad6872c670c1ee453afdc81501d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 65,
   "rotationCenterY": 26,
@@ -1730,10 +1730,10 @@
   ]
  },
  {
-  "assetId": "9e2cfe05efae832940dbf9f70ac49504",
+  "assetId": "22960bec663e6ecde89e634159866077",
   "name": "Button back",
   "bitmapResolution": 1,
-  "md5ext": "9e2cfe05efae832940dbf9f70ac49504.svg",
+  "md5ext": "22960bec663e6ecde89e634159866077.svg",
   "dataFormat": "svg",
   "rotationCenterX": 65,
   "rotationCenterY": 26,
@@ -1742,10 +1742,10 @@
   ]
  },
  {
-  "assetId": "45c22d2f0bf53c72ab7a173603d6fda8",
+  "assetId": "be2c6e8a501568c13f3f5c74486a44f7",
   "name": "Button sound on",
   "bitmapResolution": 1,
-  "md5ext": "45c22d2f0bf53c72ab7a173603d6fda8.svg",
+  "md5ext": "be2c6e8a501568c13f3f5c74486a44f7.svg",
   "dataFormat": "svg",
   "rotationCenterX": 65,
   "rotationCenterY": 26,
@@ -1754,10 +1754,10 @@
   ]
  },
  {
-  "assetId": "e22307b511a537dab14b0fb9834600a0",
+  "assetId": "08e531f79265ce0b396a78fb66832d95",
   "name": "Button sound off",
   "bitmapResolution": 1,
-  "md5ext": "e22307b511a537dab14b0fb9834600a0.svg",
+  "md5ext": "08e531f79265ce0b396a78fb66832d95.svg",
   "dataFormat": "svg",
   "rotationCenterX": 65,
   "rotationCenterY": 26,
@@ -1766,10 +1766,10 @@
   ]
  },
  {
-  "assetId": "27cc45d742593044e35c3d939ae17732",
+  "assetId": "63e1c1b01fc4832ada41d8fe96bf5331",
   "name": "Arrow orange",
   "bitmapResolution": 1,
-  "md5ext": "27cc45d742593044e35c3d939ae17732.svg",
+  "md5ext": "63e1c1b01fc4832ada41d8fe96bf5331.svg",
   "dataFormat": "svg",
   "rotationCenterX": 34,
   "rotationCenterY": 32,
@@ -1778,10 +1778,10 @@
   ]
  },
  {
-  "assetId": "c562c88244c686b92f7bbff438a9982b",
+  "assetId": "7b1087edaf65ae1ed55e44cb688d296b",
   "name": "Arrow blue",
   "bitmapResolution": 1,
-  "md5ext": "c562c88244c686b92f7bbff438a9982b.svg",
+  "md5ext": "7b1087edaf65ae1ed55e44cb688d296b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 34,
   "rotationCenterY": 32,
@@ -1790,10 +1790,10 @@
   ]
  },
  {
-  "assetId": "6f76a25b8eebe14f3f6874b605bb1007",
+  "assetId": "d5e64e4599904193241d3919db7497ee",
   "name": "Canoe a",
   "bitmapResolution": 1,
-  "md5ext": "6f76a25b8eebe14f3f6874b605bb1007.svg",
+  "md5ext": "d5e64e4599904193241d3919db7497ee.svg",
   "dataFormat": "svg",
   "rotationCenterX": 60,
   "rotationCenterY": 31,
@@ -1802,10 +1802,10 @@
   ]
  },
  {
-  "assetId": "bd75e9e703578ed95842031648e4a2ce",
+  "assetId": "e05ed9db6ab8288ba777a381654dbd54",
   "name": "Canoe b",
   "bitmapResolution": 1,
-  "md5ext": "bd75e9e703578ed95842031648e4a2ce.svg",
+  "md5ext": "e05ed9db6ab8288ba777a381654dbd54.svg",
   "dataFormat": "svg",
   "rotationCenterX": 60,
   "rotationCenterY": 31,
@@ -1814,10 +1814,10 @@
   ]
  },
  {
-  "assetId": "1b7d8c2150571dc6f131c06a183fad05",
+  "assetId": "e6e238c343e851f75372d5a5f5c9bd21",
   "name": "Dice 1",
   "bitmapResolution": 1,
-  "md5ext": "1b7d8c2150571dc6f131c06a183fad05.svg",
+  "md5ext": "e6e238c343e851f75372d5a5f5c9bd21.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1826,10 +1826,10 @@
   ]
  },
  {
-  "assetId": "4a1633ebb2e8205e940016b52a598314",
+  "assetId": "521154d8f641813ee73889bfb82ec14f",
   "name": "Dice 2",
   "bitmapResolution": 1,
-  "md5ext": "4a1633ebb2e8205e940016b52a598314.svg",
+  "md5ext": "521154d8f641813ee73889bfb82ec14f.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1838,10 +1838,10 @@
   ]
  },
  {
-  "assetId": "66c7ddfda115abca72a3968f73f8ba2e",
+  "assetId": "961be6e6a32d962bb094ff7eaa44584b",
   "name": "Dice 3",
   "bitmapResolution": 1,
-  "md5ext": "66c7ddfda115abca72a3968f73f8ba2e.svg",
+  "md5ext": "961be6e6a32d962bb094ff7eaa44584b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1850,10 +1850,10 @@
   ]
  },
  {
-  "assetId": "d7d1e4f725464055fb4c1cb3ba225760",
+  "assetId": "5ef4470a17084851a5e6684aa9772607",
   "name": "Dice 4",
   "bitmapResolution": 1,
-  "md5ext": "d7d1e4f725464055fb4c1cb3ba225760.svg",
+  "md5ext": "5ef4470a17084851a5e6684aa9772607.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1862,10 +1862,10 @@
   ]
  },
  {
-  "assetId": "20834695bc2b47e4ed6f964ab4cec028",
+  "assetId": "a8a3d90f22ab6c522021c3055aaf1bd2",
   "name": "Dice 5",
   "bitmapResolution": 1,
-  "md5ext": "20834695bc2b47e4ed6f964ab4cec028.svg",
+  "md5ext": "a8a3d90f22ab6c522021c3055aaf1bd2.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1874,10 +1874,10 @@
   ]
  },
  {
-  "assetId": "b1a9d1df8e8473029cc3f3fa8640b46e",
+  "assetId": "386b21419360dcbab3eb1360d6221e3a",
   "name": "Dice 6",
   "bitmapResolution": 1,
-  "md5ext": "b1a9d1df8e8473029cc3f3fa8640b46e.svg",
+  "md5ext": "386b21419360dcbab3eb1360d6221e3a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 30,
   "rotationCenterY": 30,
@@ -1886,10 +1886,10 @@
   ]
  },
  {
-  "assetId": "91ecdc2e816cb39ca2185550cda32e2f",
+  "assetId": "07c83512b8a7a9228f47e7bbd0b93d4d",
   "name": "Bar blue",
   "bitmapResolution": 1,
-  "md5ext": "91ecdc2e816cb39ca2185550cda32e2f.svg",
+  "md5ext": "07c83512b8a7a9228f47e7bbd0b93d4d.svg",
   "dataFormat": "svg",
   "rotationCenterX": 17,
   "rotationCenterY": 50,
@@ -1898,10 +1898,10 @@
   ]
  },
  {
-  "assetId": "4ce38496acf85dab5947d5708945d73a",
+  "assetId": "dd757ae94a3ba40526d7d8b98a57184c",
   "name": "Bar orange",
   "bitmapResolution": 1,
-  "md5ext": "4ce38496acf85dab5947d5708945d73a.svg",
+  "md5ext": "dd757ae94a3ba40526d7d8b98a57184c.svg",
   "dataFormat": "svg",
   "rotationCenterX": 17,
   "rotationCenterY": 50,
@@ -1910,10 +1910,10 @@
   ]
  },
  {
-  "assetId": "139ec97116e5a59bd64f928fb5cc8429",
+  "assetId": "c47028ee67b227fe2b9bf4c4776d895b",
   "name": "Map a",
   "bitmapResolution": 1,
-  "md5ext": "139ec97116e5a59bd64f928fb5cc8429.svg",
+  "md5ext": "c47028ee67b227fe2b9bf4c4776d895b.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 35,
@@ -1922,15 +1922,3915 @@
   ]
  },
  {
-  "assetId": "f33b825fc7698ca6aff844bddb0365ac",
+  "assetId": "b4aa71b056734b788d876ae2d088dc2c",
   "name": "Map b",
   "bitmapResolution": 1,
-  "md5ext": "f33b825fc7698ca6aff844bddb0365ac.svg",
+  "md5ext": "b4aa71b056734b788d876ae2d088dc2c.svg",
   "dataFormat": "svg",
   "rotationCenterX": 45,
   "rotationCenterY": 35,
   "tags": [
    "adventure"
+  ]
+ },
+ {
+  "assetId": "16995d2f87cf29199ae1f80ce581cae6",
+  "name": "Penguin a",
+  "bitmapResolution": 1,
+  "md5ext": "16995d2f87cf29199ae1f80ce581cae6.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "e09be7b5568e0740dff61fe527879b03",
+  "name": "Penguin b",
+  "bitmapResolution": 1,
+  "md5ext": "e09be7b5568e0740dff61fe527879b03.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "d7310cb3bd54e28454a78535c7e45939",
+  "name": "Penguin jump",
+  "bitmapResolution": 1,
+  "md5ext": "d7310cb3bd54e28454a78535c7e45939.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "89197f3cd185fd1020279b5ce8c07b5b",
+  "name": "Penguin happy",
+  "bitmapResolution": 1,
+  "md5ext": "89197f3cd185fd1020279b5ce8c07b5b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "c3ad00eaf11ae45add6edf380a2852f2",
+  "name": "Kitten a",
+  "bitmapResolution": 1,
+  "md5ext": "c3ad00eaf11ae45add6edf380a2852f2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "19d7486922ecc74cb88389f3e955bf0d",
+  "name": "Kitten b",
+  "bitmapResolution": 1,
+  "md5ext": "19d7486922ecc74cb88389f3e955bf0d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "428f26476150f8717bab07d1de231dc2",
+  "name": "Kitten jump",
+  "bitmapResolution": 1,
+  "md5ext": "428f26476150f8717bab07d1de231dc2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "2ae03b77d194cc26c27654724072d5b5",
+  "name": "Kitten happy",
+  "bitmapResolution": 1,
+  "md5ext": "2ae03b77d194cc26c27654724072d5b5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 50,
+  "rotationCenterY": 58,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "7de12bc8480251b74029f0544c02ec87",
+  "name": "Turtle a",
+  "bitmapResolution": 1,
+  "md5ext": "7de12bc8480251b74029f0544c02ec87.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "assetId": "7d3394d806bdf495b66b8f583b263a90",
+  "name": "Treasure Map a",
+  "bitmapResolution": 1,
+  "md5ext": "7d3394d806bdf495b66b8f583b263a90.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "e82d416182dde23c5794d1998eecca4a",
+  "name": "Rolled Scroll a",
+  "bitmapResolution": 1,
+  "md5ext": "e82d416182dde23c5794d1998eecca4a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "0a304f8448078618e3e9c9ea3c597b29",
+  "name": "Compass a",
+  "bitmapResolution": 1,
+  "md5ext": "0a304f8448078618e3e9c9ea3c597b29.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "8abdc8fa20348972421c0ca71c0a17e9",
+  "name": "Binoculars a",
+  "bitmapResolution": 1,
+  "md5ext": "8abdc8fa20348972421c0ca71c0a17e9.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "eb6e40e516d220be5c388673f7afea31",
+  "name": "Flask a",
+  "bitmapResolution": 1,
+  "md5ext": "eb6e40e516d220be5c388673f7afea31.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "b00d3fcba9e0596f1578261736f6e557",
+  "name": "Camera a",
+  "bitmapResolution": 1,
+  "md5ext": "b00d3fcba9e0596f1578261736f6e557.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "e61ffa434392b8d3dfd752dd35219e65",
+  "name": "Fishing Pole a",
+  "bitmapResolution": 1,
+  "md5ext": "e61ffa434392b8d3dfd752dd35219e65.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "dfdd37627cf89424afd7236590d025d5",
+  "name": "Torch a",
+  "bitmapResolution": 1,
+  "md5ext": "dfdd37627cf89424afd7236590d025d5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "7caa0c7836d44b60cfb3bf4ea8f5638d",
+  "name": "Axe a",
+  "bitmapResolution": 1,
+  "md5ext": "7caa0c7836d44b60cfb3bf4ea8f5638d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "385c83a8c7ff62948667f567cdeb6a59",
+  "name": "Shovel a",
+  "bitmapResolution": 1,
+  "md5ext": "385c83a8c7ff62948667f567cdeb6a59.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "8b4322765f5d122daa368f2a9803651a",
+  "name": "Hammer a",
+  "bitmapResolution": 1,
+  "md5ext": "8b4322765f5d122daa368f2a9803651a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "90dd89d05b6fe70b1847ce88597f464c",
+  "name": "Pickaxe a",
+  "bitmapResolution": 1,
+  "md5ext": "90dd89d05b6fe70b1847ce88597f464c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "90928d13547bae0cbf95950fccdb426b",
+  "name": "Rope a",
+  "bitmapResolution": 1,
+  "md5ext": "90928d13547bae0cbf95950fccdb426b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "1a10753c46ef936802383c49821a5289",
+  "name": "Boot a",
+  "bitmapResolution": 1,
+  "md5ext": "1a10753c46ef936802383c49821a5289.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "c0d6ba587158c8b602f8afc5f8a682b9",
+  "name": "Hat a",
+  "bitmapResolution": 1,
+  "md5ext": "c0d6ba587158c8b602f8afc5f8a682b9.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "ee9abbbfb06903cb22dee727f77a4729",
+  "name": "Canoe Paddle a",
+  "bitmapResolution": 1,
+  "md5ext": "ee9abbbfb06903cb22dee727f77a4729.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "camp"
+  ]
+ },
+ {
+  "assetId": "2fb5a6e5e4f57720b620ec0800789d11",
+  "name": "Apple a",
+  "bitmapResolution": 1,
+  "md5ext": "2fb5a6e5e4f57720b620ec0800789d11.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "916a0ee69ec08a696c262a632bdfc76a",
+  "name": "Pear a",
+  "bitmapResolution": 1,
+  "md5ext": "916a0ee69ec08a696c262a632bdfc76a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "7e0b0f1eac3be3c673b3b3f39d7850e7",
+  "name": "Orange a",
+  "bitmapResolution": 1,
+  "md5ext": "7e0b0f1eac3be3c673b3b3f39d7850e7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "71bb050c0f2f12b49cbead68251a625a",
+  "name": "Banana a",
+  "bitmapResolution": 1,
+  "md5ext": "71bb050c0f2f12b49cbead68251a625a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "c5de4c7d45b21d036b59f54bdf25f903",
+  "name": "Strawberry a",
+  "bitmapResolution": 1,
+  "md5ext": "c5de4c7d45b21d036b59f54bdf25f903.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "b2d4f7a52997a8bd97d4383b4a6ddf11",
+  "name": "Grapes a",
+  "bitmapResolution": 1,
+  "md5ext": "b2d4f7a52997a8bd97d4383b4a6ddf11.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "b416f18ddd73fd81e89f2aa7e45d6e7d",
+  "name": "Cherries a",
+  "bitmapResolution": 1,
+  "md5ext": "b416f18ddd73fd81e89f2aa7e45d6e7d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "6816ca5f9d3a5f8e6552dac803f5846d",
+  "name": "Blueberries a",
+  "bitmapResolution": 1,
+  "md5ext": "6816ca5f9d3a5f8e6552dac803f5846d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "7a7968f8dbe36d1358e769f76976ba07",
+  "name": "Watermelon a",
+  "bitmapResolution": 1,
+  "md5ext": "7a7968f8dbe36d1358e769f76976ba07.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "5726d3b98e2332b1e7c6f42de6611e6a",
+  "name": "Pineapple a",
+  "bitmapResolution": 1,
+  "md5ext": "5726d3b98e2332b1e7c6f42de6611e6a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "20aa75b311759b4de966b8fadedb2e26",
+  "name": "Carrot a",
+  "bitmapResolution": 1,
+  "md5ext": "20aa75b311759b4de966b8fadedb2e26.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "9d1211f85a3a1be0d9ce60643918816d",
+  "name": "Pumpkin a",
+  "bitmapResolution": 1,
+  "md5ext": "9d1211f85a3a1be0d9ce60643918816d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "a3e2b1e24492dab69ae5b9eb19fdb12a",
+  "name": "Corn a",
+  "bitmapResolution": 1,
+  "md5ext": "a3e2b1e24492dab69ae5b9eb19fdb12a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "6472eca011a0e608862f3932a6bab213",
+  "name": "Tomato a",
+  "bitmapResolution": 1,
+  "md5ext": "6472eca011a0e608862f3932a6bab213.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "5fb6dd03be34b17563757705ff1c9f29",
+  "name": "Radish a",
+  "bitmapResolution": 1,
+  "md5ext": "5fb6dd03be34b17563757705ff1c9f29.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "146fe1d8d2c6e6df92bef5231f417442",
+  "name": "Eggplant a",
+  "bitmapResolution": 1,
+  "md5ext": "146fe1d8d2c6e6df92bef5231f417442.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "fb2957ed0be98572cf4d54d57951b3d4",
+  "name": "Croissant a",
+  "bitmapResolution": 1,
+  "md5ext": "fb2957ed0be98572cf4d54d57951b3d4.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "212fb547d567d9be419d71a8a321caa5",
+  "name": "Bread Loaf a",
+  "bitmapResolution": 1,
+  "md5ext": "212fb547d567d9be419d71a8a321caa5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "125b8d4c5556cafe954fcdb642d3e5f2",
+  "name": "Bagel a",
+  "bitmapResolution": 1,
+  "md5ext": "125b8d4c5556cafe954fcdb642d3e5f2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "16880eb20d9deeb449a601e74bf89028",
+  "name": "Cookie a",
+  "bitmapResolution": 1,
+  "md5ext": "16880eb20d9deeb449a601e74bf89028.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "c44e99df1a4a55c7741a1684484cbf72",
+  "name": "Cupcake a",
+  "bitmapResolution": 1,
+  "md5ext": "c44e99df1a4a55c7741a1684484cbf72.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "fbee089bea470062c77d71ef87558479",
+  "name": "Donut a",
+  "bitmapResolution": 1,
+  "md5ext": "fbee089bea470062c77d71ef87558479.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "2fd7b849c171ed0975c322c203b1c390",
+  "name": "Cake Slice a",
+  "bitmapResolution": 1,
+  "md5ext": "2fd7b849c171ed0975c322c203b1c390.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "4f2219ebd1d88f96a35be749e945a29e",
+  "name": "Ice Cream a",
+  "bitmapResolution": 1,
+  "md5ext": "4f2219ebd1d88f96a35be749e945a29e.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "f58c57e7eb92e0fed8cda916e6079c12",
+  "name": "Popcorn a",
+  "bitmapResolution": 1,
+  "md5ext": "f58c57e7eb92e0fed8cda916e6079c12.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "e7e111fd937ff6be1d19cd86086e9663",
+  "name": "Hot Chocolate a",
+  "bitmapResolution": 1,
+  "md5ext": "e7e111fd937ff6be1d19cd86086e9663.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "6e7cb6ef9692df63ec100aa048f0430f",
+  "name": "Juice Box a",
+  "bitmapResolution": 1,
+  "md5ext": "6e7cb6ef9692df63ec100aa048f0430f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "106e5533a81130249fc43fd69221f644",
+  "name": "Milk a",
+  "bitmapResolution": 1,
+  "md5ext": "106e5533a81130249fc43fd69221f644.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "01c82fdde49ddbf1f18f03a80133b35d",
+  "name": "Cheese a",
+  "bitmapResolution": 1,
+  "md5ext": "01c82fdde49ddbf1f18f03a80133b35d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "62e2bb069944d4ffb4a01201e9191db1",
+  "name": "Sandwich a",
+  "bitmapResolution": 1,
+  "md5ext": "62e2bb069944d4ffb4a01201e9191db1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "7ef208b20b526b1d10380c8f24d083c0",
+  "name": "Pizza a",
+  "bitmapResolution": 1,
+  "md5ext": "7ef208b20b526b1d10380c8f24d083c0.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "30175637e59891a2b5b93acce98dd4d1",
+  "name": "Honey Jar a",
+  "bitmapResolution": 1,
+  "md5ext": "30175637e59891a2b5b93acce98dd4d1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "assetId": "8033f60c912566c8cd744e27622e8b49",
+  "name": "Rose a",
+  "bitmapResolution": 1,
+  "md5ext": "8033f60c912566c8cd744e27622e8b49.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "738bff406b61db4af79025b233f9edcf",
+  "name": "Daisy a",
+  "bitmapResolution": 1,
+  "md5ext": "738bff406b61db4af79025b233f9edcf.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "97a418ce26c398eb640b7544c18405fb",
+  "name": "Tulip a",
+  "bitmapResolution": 1,
+  "md5ext": "97a418ce26c398eb640b7544c18405fb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "01c575435163ebce004778551fab20e3",
+  "name": "Sunflower a",
+  "bitmapResolution": 1,
+  "md5ext": "01c575435163ebce004778551fab20e3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "913ce846408818c051d91ca77d392793",
+  "name": "Cactus a",
+  "bitmapResolution": 1,
+  "md5ext": "913ce846408818c051d91ca77d392793.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "e47c2d760f4e29af7443343ea73eecd9",
+  "name": "Fern a",
+  "bitmapResolution": 1,
+  "md5ext": "e47c2d760f4e29af7443343ea73eecd9.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "0cdada436f42a62753b537825d4429da",
+  "name": "Sprout a",
+  "bitmapResolution": 1,
+  "md5ext": "0cdada436f42a62753b537825d4429da.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "ce40ebf0580229b983d9a89948fb128a",
+  "name": "Reed Grass a",
+  "bitmapResolution": 1,
+  "md5ext": "ce40ebf0580229b983d9a89948fb128a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "14e22e3ddc80229f893685359899f2bf",
+  "name": "Lily Pad a",
+  "bitmapResolution": 1,
+  "md5ext": "14e22e3ddc80229f893685359899f2bf.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "111e13a97547f49be8a3082bc081b366",
+  "name": "Water Lily a",
+  "bitmapResolution": 1,
+  "md5ext": "111e13a97547f49be8a3082bc081b366.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "9f2a6020593af5780a59050229bff7d5",
+  "name": "Pinecone a",
+  "bitmapResolution": 1,
+  "md5ext": "9f2a6020593af5780a59050229bff7d5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "31ddcd006d121301077d7d66264e319b",
+  "name": "Log a",
+  "bitmapResolution": 1,
+  "md5ext": "31ddcd006d121301077d7d66264e319b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "4b23113e0d67f1d3155c092a098afa60",
+  "name": "Stump a",
+  "bitmapResolution": 1,
+  "md5ext": "4b23113e0d67f1d3155c092a098afa60.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "178c54ed8aa911dcedc37cfba9a6bfc1",
+  "name": "Nest a",
+  "bitmapResolution": 1,
+  "md5ext": "178c54ed8aa911dcedc37cfba9a6bfc1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "16571941771d4fa903660a25bb83b31a",
+  "name": "Honeycomb a",
+  "bitmapResolution": 1,
+  "md5ext": "16571941771d4fa903660a25bb83b31a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "9ee3c3e05d42f98136000ccdefcaa3d5",
+  "name": "Seashell a",
+  "bitmapResolution": 1,
+  "md5ext": "9ee3c3e05d42f98136000ccdefcaa3d5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "forest"
+  ]
+ },
+ {
+  "assetId": "4ae3b1f332f6aed08e73ac6c10332278",
+  "name": "Satellite a",
+  "bitmapResolution": 1,
+  "md5ext": "4ae3b1f332f6aed08e73ac6c10332278.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "7f087ad2ba7c84ec1d1998e1b3eb09ff",
+  "name": "UFO a",
+  "bitmapResolution": 1,
+  "md5ext": "7f087ad2ba7c84ec1d1998e1b3eb09ff.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "0f76d11f8a3537e630f0859ebcb349ae",
+  "name": "Purple Alien a",
+  "bitmapResolution": 1,
+  "md5ext": "0f76d11f8a3537e630f0859ebcb349ae.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "55dbf424f845d9a3e768511f4ab73685",
+  "name": "Robot a",
+  "bitmapResolution": 1,
+  "md5ext": "55dbf424f845d9a3e768511f4ab73685.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "bf85f87e08c1213e501fc214389c66ed",
+  "name": "Astronaut Helmet a",
+  "bitmapResolution": 1,
+  "md5ext": "bf85f87e08c1213e501fc214389c66ed.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "0137ad6811d3e071ff30a6b6db144b99",
+  "name": "Planet a",
+  "bitmapResolution": 1,
+  "md5ext": "0137ad6811d3e071ff30a6b6db144b99.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "3206b4c747ed5e155c35cce797011628",
+  "name": "Asteroid a",
+  "bitmapResolution": 1,
+  "md5ext": "3206b4c747ed5e155c35cce797011628.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "d22365c8aab84542d3bb1cb1bf502cb7",
+  "name": "Comet a",
+  "bitmapResolution": 1,
+  "md5ext": "d22365c8aab84542d3bb1cb1bf502cb7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "ab81c9ec22c40df02f948cc259d9b763",
+  "name": "Telescope a",
+  "bitmapResolution": 1,
+  "md5ext": "ab81c9ec22c40df02f948cc259d9b763.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "1b71b4ffaca158fb1c0d3e083cef7e17",
+  "name": "Magnet a",
+  "bitmapResolution": 1,
+  "md5ext": "1b71b4ffaca158fb1c0d3e083cef7e17.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "1c7caddd2ef0eff60860d09cffd7278e",
+  "name": "Battery a",
+  "bitmapResolution": 1,
+  "md5ext": "1c7caddd2ef0eff60860d09cffd7278e.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "a7039dd7b8e506eb923596d958d2a22b",
+  "name": "Microchip a",
+  "bitmapResolution": 1,
+  "md5ext": "a7039dd7b8e506eb923596d958d2a22b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "e823c78b636d3f60714a48160ab62d4b",
+  "name": "Gear a",
+  "bitmapResolution": 1,
+  "md5ext": "e823c78b636d3f60714a48160ab62d4b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "b0192e37d88f73bbd73b513543e4d3c0",
+  "name": "Lightbulb a",
+  "bitmapResolution": 1,
+  "md5ext": "b0192e37d88f73bbd73b513543e4d3c0.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "b58e9b50318c0c17625819f26632de72",
+  "name": "Radio a",
+  "bitmapResolution": 1,
+  "md5ext": "b58e9b50318c0c17625819f26632de72.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "7a0d8c483a385122fbfd0e1c93ddd69d",
+  "name": "Gamepad a",
+  "bitmapResolution": 1,
+  "md5ext": "7a0d8c483a385122fbfd0e1c93ddd69d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "assetId": "3d3a7ddc88a46ee6d6eef5a7a9bda8fc",
+  "name": "Crown a",
+  "bitmapResolution": 1,
+  "md5ext": "3d3a7ddc88a46ee6d6eef5a7a9bda8fc.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "04c4ae75ded8794cf1f4303957a6e711",
+  "name": "Shield a",
+  "bitmapResolution": 1,
+  "md5ext": "04c4ae75ded8794cf1f4303957a6e711.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "b85ac86cd53a58eee6eb9e0648745550",
+  "name": "Magic Wand a",
+  "bitmapResolution": 1,
+  "md5ext": "b85ac86cd53a58eee6eb9e0648745550.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "4c56b40620beb1c9da3fda49b1f6e439",
+  "name": "Wizard Hat a",
+  "bitmapResolution": 1,
+  "md5ext": "4c56b40620beb1c9da3fda49b1f6e439.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "16c3f1ff31cb59f1950d86e9c60a2f0f",
+  "name": "Spell Book a",
+  "bitmapResolution": 1,
+  "md5ext": "16c3f1ff31cb59f1950d86e9c60a2f0f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "55021d87b89e2906bdfb7767b5a1b09b",
+  "name": "Potion Flask a",
+  "bitmapResolution": 1,
+  "md5ext": "55021d87b89e2906bdfb7767b5a1b09b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "51ec5547f5c1ab990a2b88435d2bb5fc",
+  "name": "Crystal a",
+  "bitmapResolution": 1,
+  "md5ext": "51ec5547f5c1ab990a2b88435d2bb5fc.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "c2e9bcc77940426960ec4e47141b3968",
+  "name": "Gem a",
+  "bitmapResolution": 1,
+  "md5ext": "c2e9bcc77940426960ec4e47141b3968.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "b4edf2c80cdd76587ba39cb9821c2cb3",
+  "name": "Gold Coin a",
+  "bitmapResolution": 1,
+  "md5ext": "b4edf2c80cdd76587ba39cb9821c2cb3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "ea459bed5fc0ca0ffd4d88f73abb9722",
+  "name": "Money Bag a",
+  "bitmapResolution": 1,
+  "md5ext": "ea459bed5fc0ca0ffd4d88f73abb9722.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "1f19192be37c2aff5e5bcd781eb6ca10",
+  "name": "Hourglass a",
+  "bitmapResolution": 1,
+  "md5ext": "1f19192be37c2aff5e5bcd781eb6ca10.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "1df36b9fa88fb93c51dff6dc8cd52dbf",
+  "name": "Scroll a",
+  "bitmapResolution": 1,
+  "md5ext": "1df36b9fa88fb93c51dff6dc8cd52dbf.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "4389296445f983732b59c4b707175e43",
+  "name": "Castle a",
+  "bitmapResolution": 1,
+  "md5ext": "4389296445f983732b59c4b707175e43.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "4cd79575dcbef487b132946cf1102ee8",
+  "name": "Drawbridge a",
+  "bitmapResolution": 1,
+  "md5ext": "4cd79575dcbef487b132946cf1102ee8.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "2c95773117fb2dcf960f3296e89d7c92",
+  "name": "Wooden Crate a",
+  "bitmapResolution": 1,
+  "md5ext": "2c95773117fb2dcf960f3296e89d7c92.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "d4742accbb74cd6732359d58e084c5ad",
+  "name": "Barrel a",
+  "bitmapResolution": 1,
+  "md5ext": "d4742accbb74cd6732359d58e084c5ad.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "adventure"
+  ]
+ },
+ {
+  "assetId": "d9608a164556d4ca20d1d2ade8f6e494",
+  "name": "Sailboat a",
+  "bitmapResolution": 1,
+  "md5ext": "d9608a164556d4ca20d1d2ade8f6e494.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "5d1910ba1fc4ad40dd7d53ff2a0cc9f8",
+  "name": "Lighthouse a",
+  "bitmapResolution": 1,
+  "md5ext": "5d1910ba1fc4ad40dd7d53ff2a0cc9f8.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "eb86f5f55506af69ab7f880fc60c6809",
+  "name": "Beach Umbrella a",
+  "bitmapResolution": 1,
+  "md5ext": "eb86f5f55506af69ab7f880fc60c6809.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "9a700af826d6cb93f1a1f677ff671a8a",
+  "name": "Sand Castle a",
+  "bitmapResolution": 1,
+  "md5ext": "9a700af826d6cb93f1a1f677ff671a8a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "f90b18c2f9d7d9f050beb9b768993c10",
+  "name": "Bucket a",
+  "bitmapResolution": 1,
+  "md5ext": "f90b18c2f9d7d9f050beb9b768993c10.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "c6a38ca93ac716b39b36152174914728",
+  "name": "Surfboard a",
+  "bitmapResolution": 1,
+  "md5ext": "c6a38ca93ac716b39b36152174914728.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "52b7dbd1c0c920fc77a7c446c9c14f79",
+  "name": "Lifebuoy a",
+  "bitmapResolution": 1,
+  "md5ext": "52b7dbd1c0c920fc77a7c446c9c14f79.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "805663e93f8c3972bd81786be3faf358",
+  "name": "Anchor a",
+  "bitmapResolution": 1,
+  "md5ext": "805663e93f8c3972bd81786be3faf358.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "5e7c7312d8564d91cb70ad732bfa2bef",
+  "name": "Coral a",
+  "bitmapResolution": 1,
+  "md5ext": "5e7c7312d8564d91cb70ad732bfa2bef.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "89049aeff1c9ef9f842da825a7f7cf15",
+  "name": "Starfish a",
+  "bitmapResolution": 1,
+  "md5ext": "89049aeff1c9ef9f842da825a7f7cf15.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "85c51864261df4daa3af6e848ce64011",
+  "name": "Crab a",
+  "bitmapResolution": 1,
+  "md5ext": "85c51864261df4daa3af6e848ce64011.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "bafd00eef429270ba582eba36ad74c4c",
+  "name": "Lobster a",
+  "bitmapResolution": 1,
+  "md5ext": "bafd00eef429270ba582eba36ad74c4c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "d513c57b49ef50b74690ea0ce13db181",
+  "name": "Whale a",
+  "bitmapResolution": 1,
+  "md5ext": "d513c57b49ef50b74690ea0ce13db181.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "ee02d93016f669170bc822a50598abf3",
+  "name": "Dolphin a",
+  "bitmapResolution": 1,
+  "md5ext": "ee02d93016f669170bc822a50598abf3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "f8316590b9f6c9002be06702888934e4",
+  "name": "Octopus a",
+  "bitmapResolution": 1,
+  "md5ext": "f8316590b9f6c9002be06702888934e4.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "6749305759620f515cc7ab63369f43d5",
+  "name": "Jellyfish a",
+  "bitmapResolution": 1,
+  "md5ext": "6749305759620f515cc7ab63369f43d5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "ocean"
+  ]
+ },
+ {
+  "assetId": "9d13abaab1343770ce0cf520400f39b6",
+  "name": "Soccer Ball a",
+  "bitmapResolution": 1,
+  "md5ext": "9d13abaab1343770ce0cf520400f39b6.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "60620a9bb5e62e08c58ae7200c3c8d3a",
+  "name": "Basketball a",
+  "bitmapResolution": 1,
+  "md5ext": "60620a9bb5e62e08c58ae7200c3c8d3a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "5e0c939ef03cf7313e0c83250d7498f7",
+  "name": "Baseball a",
+  "bitmapResolution": 1,
+  "md5ext": "5e0c939ef03cf7313e0c83250d7498f7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "e227bab9e73863e9ac36e9679af4476c",
+  "name": "Tennis Ball a",
+  "bitmapResolution": 1,
+  "md5ext": "e227bab9e73863e9ac36e9679af4476c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "0a28d28920cd632bf48430886c833083",
+  "name": "Skateboard a",
+  "bitmapResolution": 1,
+  "md5ext": "0a28d28920cd632bf48430886c833083.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "9529068962a30d871e80ac3c26ac43f0",
+  "name": "Bicycle a",
+  "bitmapResolution": 1,
+  "md5ext": "9529068962a30d871e80ac3c26ac43f0.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "51e451b14a60aa652defc09761c8e05d",
+  "name": "Red Car a",
+  "bitmapResolution": 1,
+  "md5ext": "51e451b14a60aa652defc09761c8e05d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "e129cf7a0ac60820537c307fccb17cdb",
+  "name": "Bus a",
+  "bitmapResolution": 1,
+  "md5ext": "e129cf7a0ac60820537c307fccb17cdb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "7ecbfd0e8d2709b1b42bcbe207644cb5",
+  "name": "Train a",
+  "bitmapResolution": 1,
+  "md5ext": "7ecbfd0e8d2709b1b42bcbe207644cb5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "c373aa64665b3f024482cad076d20c34",
+  "name": "Hot Air Balloon a",
+  "bitmapResolution": 1,
+  "md5ext": "c373aa64665b3f024482cad076d20c34.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "4f6e3e418f75359d28b0a34656e2cd09",
+  "name": "Plane a",
+  "bitmapResolution": 1,
+  "md5ext": "4f6e3e418f75359d28b0a34656e2cd09.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "adc21fc5f143a740097a0dee10df9a8d",
+  "name": "Kite a",
+  "bitmapResolution": 1,
+  "md5ext": "adc21fc5f143a740097a0dee10df9a8d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "9f72052b6459355cd98ab3ac71a3bfd3",
+  "name": "Trophy a",
+  "bitmapResolution": 1,
+  "md5ext": "9f72052b6459355cd98ab3ac71a3bfd3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "a5250d1b5f3194c27ad85d4119165ec7",
+  "name": "Medal a",
+  "bitmapResolution": 1,
+  "md5ext": "a5250d1b5f3194c27ad85d4119165ec7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "67fb47ba7491318954367ce38e6d1837",
+  "name": "Stopwatch a",
+  "bitmapResolution": 1,
+  "md5ext": "67fb47ba7491318954367ce38e6d1837.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "59d539fb1cb42b713a8386373eb46460",
+  "name": "Whistle a",
+  "bitmapResolution": 1,
+  "md5ext": "59d539fb1cb42b713a8386373eb46460.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 40,
+  "rotationCenterY": 40,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "16dd3dcb77a30e9b589b69e778453ec7",
+  "name": "Honey Letters A",
+  "bitmapResolution": 1,
+  "md5ext": "16dd3dcb77a30e9b589b69e778453ec7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "09fb5fda7d4ac335ed707eda6026b682",
+  "name": "Honey Letters B",
+  "bitmapResolution": 1,
+  "md5ext": "09fb5fda7d4ac335ed707eda6026b682.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "ff3c266d66b30d5704a4becb74db2dd7",
+  "name": "Honey Letters C",
+  "bitmapResolution": 1,
+  "md5ext": "ff3c266d66b30d5704a4becb74db2dd7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "4f8082c81f8aebf09cc8a684464cb54e",
+  "name": "Honey Letters D",
+  "bitmapResolution": 1,
+  "md5ext": "4f8082c81f8aebf09cc8a684464cb54e.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f3d3b0410343a32aaf4ee4aadfdfaf89",
+  "name": "Honey Letters E",
+  "bitmapResolution": 1,
+  "md5ext": "f3d3b0410343a32aaf4ee4aadfdfaf89.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "440ff057f07df5b57a98fef36ec7f57c",
+  "name": "Honey Letters F",
+  "bitmapResolution": 1,
+  "md5ext": "440ff057f07df5b57a98fef36ec7f57c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6a4c176c66be339e1a76d1339c4b7533",
+  "name": "Honey Letters G",
+  "bitmapResolution": 1,
+  "md5ext": "6a4c176c66be339e1a76d1339c4b7533.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "c16fd032c0b43fbdb198976c5360eac7",
+  "name": "Honey Letters H",
+  "bitmapResolution": 1,
+  "md5ext": "c16fd032c0b43fbdb198976c5360eac7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "04475c5edc97f6aff2f86d8a219bd8c8",
+  "name": "Honey Letters I",
+  "bitmapResolution": 1,
+  "md5ext": "04475c5edc97f6aff2f86d8a219bd8c8.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "8e9d13e295c980d835babc377def63f1",
+  "name": "Honey Letters J",
+  "bitmapResolution": 1,
+  "md5ext": "8e9d13e295c980d835babc377def63f1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "76ea8ce256631e24dd700b162b6513f1",
+  "name": "Honey Letters K",
+  "bitmapResolution": 1,
+  "md5ext": "76ea8ce256631e24dd700b162b6513f1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "9a175fd051e758226cb080e83934003a",
+  "name": "Honey Letters L",
+  "bitmapResolution": 1,
+  "md5ext": "9a175fd051e758226cb080e83934003a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "ef063afcebba61fd4cfe0920836e9228",
+  "name": "Honey Letters M",
+  "bitmapResolution": 1,
+  "md5ext": "ef063afcebba61fd4cfe0920836e9228.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "58e97d8553edc63848e1bce2a96d9089",
+  "name": "Honey Letters N",
+  "bitmapResolution": 1,
+  "md5ext": "58e97d8553edc63848e1bce2a96d9089.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "8ec5a8b07b204f539c71dcfc2ee6c33b",
+  "name": "Honey Letters O",
+  "bitmapResolution": 1,
+  "md5ext": "8ec5a8b07b204f539c71dcfc2ee6c33b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "d1f4ea9435fc17abfb7bd86a8be52489",
+  "name": "Honey Letters P",
+  "bitmapResolution": 1,
+  "md5ext": "d1f4ea9435fc17abfb7bd86a8be52489.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "3b0d31a9d4690ef7a35fcbc45a6d2f6c",
+  "name": "Honey Letters Q",
+  "bitmapResolution": 1,
+  "md5ext": "3b0d31a9d4690ef7a35fcbc45a6d2f6c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "947bd15673e55bfed2cb24d2651f5bbd",
+  "name": "Honey Letters R",
+  "bitmapResolution": 1,
+  "md5ext": "947bd15673e55bfed2cb24d2651f5bbd.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2d0d8d97d91325e5883cb518c5bf83fb",
+  "name": "Honey Letters S",
+  "bitmapResolution": 1,
+  "md5ext": "2d0d8d97d91325e5883cb518c5bf83fb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "021a8a4e3a938511421e424bd2f1135f",
+  "name": "Honey Letters T",
+  "bitmapResolution": 1,
+  "md5ext": "021a8a4e3a938511421e424bd2f1135f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "a3a90e89907b7a98d5155915ee1c7c87",
+  "name": "Honey Letters U",
+  "bitmapResolution": 1,
+  "md5ext": "a3a90e89907b7a98d5155915ee1c7c87.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "62f42c795159a198930d44c9f753f5b1",
+  "name": "Honey Letters V",
+  "bitmapResolution": 1,
+  "md5ext": "62f42c795159a198930d44c9f753f5b1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "a5819c1df14528b0a45fee644993876e",
+  "name": "Honey Letters W",
+  "bitmapResolution": 1,
+  "md5ext": "a5819c1df14528b0a45fee644993876e.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "4bac85f4a1159b2cf043e2aea01388f0",
+  "name": "Honey Letters X",
+  "bitmapResolution": 1,
+  "md5ext": "4bac85f4a1159b2cf043e2aea01388f0.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "712845aeb0471f25163aa4190e9d02df",
+  "name": "Honey Letters Y",
+  "bitmapResolution": 1,
+  "md5ext": "712845aeb0471f25163aa4190e9d02df.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "1357f7925f676d0be2fbd495923a246d",
+  "name": "Honey Letters Z",
+  "bitmapResolution": 1,
+  "md5ext": "1357f7925f676d0be2fbd495923a246d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "7d03408757818f65c859cb09cebdc83c",
+  "name": "Honey Digits 0",
+  "bitmapResolution": 1,
+  "md5ext": "7d03408757818f65c859cb09cebdc83c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "d0a5faaef1fa9ee84983eb7cec382fb7",
+  "name": "Honey Digits 1",
+  "bitmapResolution": 1,
+  "md5ext": "d0a5faaef1fa9ee84983eb7cec382fb7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "0c98ea44f9fef8fc3f04f4a0f51175e9",
+  "name": "Honey Digits 2",
+  "bitmapResolution": 1,
+  "md5ext": "0c98ea44f9fef8fc3f04f4a0f51175e9.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2a70ab2bd7d0a8049bb42d58b56016d1",
+  "name": "Honey Digits 3",
+  "bitmapResolution": 1,
+  "md5ext": "2a70ab2bd7d0a8049bb42d58b56016d1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "fb3423d5aa2f55fa3e94579e54e0cc50",
+  "name": "Honey Digits 4",
+  "bitmapResolution": 1,
+  "md5ext": "fb3423d5aa2f55fa3e94579e54e0cc50.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6a86fc0168b8ce89f3dad6ee18ef5c4a",
+  "name": "Honey Digits 5",
+  "bitmapResolution": 1,
+  "md5ext": "6a86fc0168b8ce89f3dad6ee18ef5c4a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "9181d791e15bbfc066d1aaa372134b92",
+  "name": "Honey Digits 6",
+  "bitmapResolution": 1,
+  "md5ext": "9181d791e15bbfc066d1aaa372134b92.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6a17af9fd68626a7a496b1a6fac5a5ae",
+  "name": "Honey Digits 7",
+  "bitmapResolution": 1,
+  "md5ext": "6a17af9fd68626a7a496b1a6fac5a5ae.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6502bae7be05f09e7c6da0c10e59a2f5",
+  "name": "Honey Digits 8",
+  "bitmapResolution": 1,
+  "md5ext": "6502bae7be05f09e7c6da0c10e59a2f5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "cf89a709a5f567c8bca509e362cffd63",
+  "name": "Honey Digits 9",
+  "bitmapResolution": 1,
+  "md5ext": "cf89a709a5f567c8bca509e362cffd63.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "5af53ca60142b9547e3cba79b7c78c84",
+  "name": "Lagoon Letters A",
+  "bitmapResolution": 1,
+  "md5ext": "5af53ca60142b9547e3cba79b7c78c84.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "5572c7c0a3c6dcff553064f21bd03306",
+  "name": "Lagoon Letters B",
+  "bitmapResolution": 1,
+  "md5ext": "5572c7c0a3c6dcff553064f21bd03306.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "74faf3ff6d7b147667f044a93a55750f",
+  "name": "Lagoon Letters C",
+  "bitmapResolution": 1,
+  "md5ext": "74faf3ff6d7b147667f044a93a55750f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "e745a33a3c458f19321022d8f109df47",
+  "name": "Lagoon Letters D",
+  "bitmapResolution": 1,
+  "md5ext": "e745a33a3c458f19321022d8f109df47.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "47879c6035f554b6e7bfa3eead2af63f",
+  "name": "Lagoon Letters E",
+  "bitmapResolution": 1,
+  "md5ext": "47879c6035f554b6e7bfa3eead2af63f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "23660e7641a8f07851e4351a030f9e41",
+  "name": "Lagoon Letters F",
+  "bitmapResolution": 1,
+  "md5ext": "23660e7641a8f07851e4351a030f9e41.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "7aca1f72b99089c49d36fa4dc4b6bc21",
+  "name": "Lagoon Letters G",
+  "bitmapResolution": 1,
+  "md5ext": "7aca1f72b99089c49d36fa4dc4b6bc21.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "3711ac6929a21d508c55e5f36f85b468",
+  "name": "Lagoon Letters H",
+  "bitmapResolution": 1,
+  "md5ext": "3711ac6929a21d508c55e5f36f85b468.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f69791ff4f4cf5e6dde9c055e4a8d129",
+  "name": "Lagoon Letters I",
+  "bitmapResolution": 1,
+  "md5ext": "f69791ff4f4cf5e6dde9c055e4a8d129.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "bdda9dea30c88b3c8fe202d470ef0c60",
+  "name": "Lagoon Letters J",
+  "bitmapResolution": 1,
+  "md5ext": "bdda9dea30c88b3c8fe202d470ef0c60.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "ecf8336cf9453b0ff28e4a95c3ad9a9a",
+  "name": "Lagoon Letters K",
+  "bitmapResolution": 1,
+  "md5ext": "ecf8336cf9453b0ff28e4a95c3ad9a9a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "310646aa751ce7277fa002f75498d963",
+  "name": "Lagoon Letters L",
+  "bitmapResolution": 1,
+  "md5ext": "310646aa751ce7277fa002f75498d963.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "966bd78bff409b78aaaf2272611ba2b3",
+  "name": "Lagoon Letters M",
+  "bitmapResolution": 1,
+  "md5ext": "966bd78bff409b78aaaf2272611ba2b3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2fc6ba40351395ce630b677939eb6e14",
+  "name": "Lagoon Letters N",
+  "bitmapResolution": 1,
+  "md5ext": "2fc6ba40351395ce630b677939eb6e14.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "04afee742740d74d48596ab7905b3493",
+  "name": "Lagoon Letters O",
+  "bitmapResolution": 1,
+  "md5ext": "04afee742740d74d48596ab7905b3493.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "d485ca88fd46b8f12d32885edcc61348",
+  "name": "Lagoon Letters P",
+  "bitmapResolution": 1,
+  "md5ext": "d485ca88fd46b8f12d32885edcc61348.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "b522af969271280388315a6aaf923593",
+  "name": "Lagoon Letters Q",
+  "bitmapResolution": 1,
+  "md5ext": "b522af969271280388315a6aaf923593.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "47fc50acbcf48255b0a69cbce09006ec",
+  "name": "Lagoon Letters R",
+  "bitmapResolution": 1,
+  "md5ext": "47fc50acbcf48255b0a69cbce09006ec.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "55dab20eebc21a053bf08e92587a754b",
+  "name": "Lagoon Letters S",
+  "bitmapResolution": 1,
+  "md5ext": "55dab20eebc21a053bf08e92587a754b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "e87bfa33ab0602fde1158480c22908b2",
+  "name": "Lagoon Letters T",
+  "bitmapResolution": 1,
+  "md5ext": "e87bfa33ab0602fde1158480c22908b2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "a4841bd2af2a50e42e4125c6c0a14263",
+  "name": "Lagoon Letters U",
+  "bitmapResolution": 1,
+  "md5ext": "a4841bd2af2a50e42e4125c6c0a14263.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "5e75f8326269447f75fbb47e1afb0a56",
+  "name": "Lagoon Letters V",
+  "bitmapResolution": 1,
+  "md5ext": "5e75f8326269447f75fbb47e1afb0a56.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "8c018498674812641c72059a09a3bdb7",
+  "name": "Lagoon Letters W",
+  "bitmapResolution": 1,
+  "md5ext": "8c018498674812641c72059a09a3bdb7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "bab4737e9cd357da2a55eb7cbdb36ec9",
+  "name": "Lagoon Letters X",
+  "bitmapResolution": 1,
+  "md5ext": "bab4737e9cd357da2a55eb7cbdb36ec9.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "41a643e5a2f4e54dc10264bb5e718843",
+  "name": "Lagoon Letters Y",
+  "bitmapResolution": 1,
+  "md5ext": "41a643e5a2f4e54dc10264bb5e718843.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "64b5ee0bc3dc9c1a2315d6d22a66284f",
+  "name": "Lagoon Letters Z",
+  "bitmapResolution": 1,
+  "md5ext": "64b5ee0bc3dc9c1a2315d6d22a66284f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "1b1545d7ffb5deee7eda74897be4eb6a",
+  "name": "Lagoon Digits 0",
+  "bitmapResolution": 1,
+  "md5ext": "1b1545d7ffb5deee7eda74897be4eb6a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f9c09400d1e8b5cfcc896e7e09903cff",
+  "name": "Lagoon Digits 1",
+  "bitmapResolution": 1,
+  "md5ext": "f9c09400d1e8b5cfcc896e7e09903cff.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "a193db4bf9db13255868a6beef5b3f41",
+  "name": "Lagoon Digits 2",
+  "bitmapResolution": 1,
+  "md5ext": "a193db4bf9db13255868a6beef5b3f41.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f50381a2bf4c4c5c9b11d4ce53ddbfeb",
+  "name": "Lagoon Digits 3",
+  "bitmapResolution": 1,
+  "md5ext": "f50381a2bf4c4c5c9b11d4ce53ddbfeb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2ac81c7607c595eb618095c49070a62a",
+  "name": "Lagoon Digits 4",
+  "bitmapResolution": 1,
+  "md5ext": "2ac81c7607c595eb618095c49070a62a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "d954c561aafb8bc24dcc846bffd5be3a",
+  "name": "Lagoon Digits 5",
+  "bitmapResolution": 1,
+  "md5ext": "d954c561aafb8bc24dcc846bffd5be3a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "e80e8281443c66977f9f85af38ae56f2",
+  "name": "Lagoon Digits 6",
+  "bitmapResolution": 1,
+  "md5ext": "e80e8281443c66977f9f85af38ae56f2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "19f72b598984901001a38e8ffe63849f",
+  "name": "Lagoon Digits 7",
+  "bitmapResolution": 1,
+  "md5ext": "19f72b598984901001a38e8ffe63849f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f95dc05f4f5936ce54da33f568ae0e73",
+  "name": "Lagoon Digits 8",
+  "bitmapResolution": 1,
+  "md5ext": "f95dc05f4f5936ce54da33f568ae0e73.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "0030b6a39098d1d140f6e19b934739ee",
+  "name": "Lagoon Digits 9",
+  "bitmapResolution": 1,
+  "md5ext": "0030b6a39098d1d140f6e19b934739ee.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "703cd31eb7ec3c388046c51451c77ab2",
+  "name": "Fern Letters A",
+  "bitmapResolution": 1,
+  "md5ext": "703cd31eb7ec3c388046c51451c77ab2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "065163bb1faf3bb67cae3ea188210142",
+  "name": "Fern Letters B",
+  "bitmapResolution": 1,
+  "md5ext": "065163bb1faf3bb67cae3ea188210142.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "ccbe1f7608cf3091ab92ede863052aab",
+  "name": "Fern Letters C",
+  "bitmapResolution": 1,
+  "md5ext": "ccbe1f7608cf3091ab92ede863052aab.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "188bb6eee15761dd9c6ab4be1ea40fee",
+  "name": "Fern Letters D",
+  "bitmapResolution": 1,
+  "md5ext": "188bb6eee15761dd9c6ab4be1ea40fee.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "017a039aa182001661870a248957b5b3",
+  "name": "Fern Letters E",
+  "bitmapResolution": 1,
+  "md5ext": "017a039aa182001661870a248957b5b3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "145d411f458c8fec03fa8b875f9c742f",
+  "name": "Fern Letters F",
+  "bitmapResolution": 1,
+  "md5ext": "145d411f458c8fec03fa8b875f9c742f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "9e2e85fb158e2878b27f6eb65e58f1c6",
+  "name": "Fern Letters G",
+  "bitmapResolution": 1,
+  "md5ext": "9e2e85fb158e2878b27f6eb65e58f1c6.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "57611a310a5867e85f17179bef7da27d",
+  "name": "Fern Letters H",
+  "bitmapResolution": 1,
+  "md5ext": "57611a310a5867e85f17179bef7da27d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "3c3366e6d9d18ce4c9df38b1a7e0cfb1",
+  "name": "Fern Letters I",
+  "bitmapResolution": 1,
+  "md5ext": "3c3366e6d9d18ce4c9df38b1a7e0cfb1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "4b7c629d7617976eb549d71559e2da16",
+  "name": "Fern Letters J",
+  "bitmapResolution": 1,
+  "md5ext": "4b7c629d7617976eb549d71559e2da16.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "fc0f52a59c8405ac9c51994580746215",
+  "name": "Fern Letters K",
+  "bitmapResolution": 1,
+  "md5ext": "fc0f52a59c8405ac9c51994580746215.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "309493cd3194be76ef77439701455006",
+  "name": "Fern Letters L",
+  "bitmapResolution": 1,
+  "md5ext": "309493cd3194be76ef77439701455006.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6e0f90c1920f86a806d2d9f608fe18df",
+  "name": "Fern Letters M",
+  "bitmapResolution": 1,
+  "md5ext": "6e0f90c1920f86a806d2d9f608fe18df.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "c39d8a7f7c9944b893923c17140b8c93",
+  "name": "Fern Letters N",
+  "bitmapResolution": 1,
+  "md5ext": "c39d8a7f7c9944b893923c17140b8c93.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "cd59dc62dbfbb64fa6ffabd6b1e75057",
+  "name": "Fern Letters O",
+  "bitmapResolution": 1,
+  "md5ext": "cd59dc62dbfbb64fa6ffabd6b1e75057.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "7e15fa235d4ab5e6ee238c27141c3e60",
+  "name": "Fern Letters P",
+  "bitmapResolution": 1,
+  "md5ext": "7e15fa235d4ab5e6ee238c27141c3e60.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "7868c266e1ca1861493cd1d2976142d6",
+  "name": "Fern Letters Q",
+  "bitmapResolution": 1,
+  "md5ext": "7868c266e1ca1861493cd1d2976142d6.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "7a8c179231a9afa7a1d5297dfab60474",
+  "name": "Fern Letters R",
+  "bitmapResolution": 1,
+  "md5ext": "7a8c179231a9afa7a1d5297dfab60474.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "d79d579231ffe94777ffdb64ae0750d8",
+  "name": "Fern Letters S",
+  "bitmapResolution": 1,
+  "md5ext": "d79d579231ffe94777ffdb64ae0750d8.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f5a6c5e0a8df569a08bed36e65352667",
+  "name": "Fern Letters T",
+  "bitmapResolution": 1,
+  "md5ext": "f5a6c5e0a8df569a08bed36e65352667.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "1054b23120e99c082bfdea4649adae3f",
+  "name": "Fern Letters U",
+  "bitmapResolution": 1,
+  "md5ext": "1054b23120e99c082bfdea4649adae3f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "465fb96d427bdd234156c3afa41d5c7c",
+  "name": "Fern Letters V",
+  "bitmapResolution": 1,
+  "md5ext": "465fb96d427bdd234156c3afa41d5c7c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "a04d718e125cb62cda947ec40a3990ec",
+  "name": "Fern Letters W",
+  "bitmapResolution": 1,
+  "md5ext": "a04d718e125cb62cda947ec40a3990ec.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "29d67e4366ed5e7edaeebc3e855aa4d1",
+  "name": "Fern Letters X",
+  "bitmapResolution": 1,
+  "md5ext": "29d67e4366ed5e7edaeebc3e855aa4d1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "fec8a73236e140b666c40509383a78aa",
+  "name": "Fern Letters Y",
+  "bitmapResolution": 1,
+  "md5ext": "fec8a73236e140b666c40509383a78aa.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "336a3bf8f909cca99fd52278b8b27c78",
+  "name": "Fern Letters Z",
+  "bitmapResolution": 1,
+  "md5ext": "336a3bf8f909cca99fd52278b8b27c78.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f400655d8e40b3b3226ae2f36fc86713",
+  "name": "Fern Digits 0",
+  "bitmapResolution": 1,
+  "md5ext": "f400655d8e40b3b3226ae2f36fc86713.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "aaacd0bd45a97575f198734613f405fc",
+  "name": "Fern Digits 1",
+  "bitmapResolution": 1,
+  "md5ext": "aaacd0bd45a97575f198734613f405fc.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "1604aa58e18ebf6b2af1cc76c6cba882",
+  "name": "Fern Digits 2",
+  "bitmapResolution": 1,
+  "md5ext": "1604aa58e18ebf6b2af1cc76c6cba882.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "301b58b04862b8166d93f5b5eb2d90ec",
+  "name": "Fern Digits 3",
+  "bitmapResolution": 1,
+  "md5ext": "301b58b04862b8166d93f5b5eb2d90ec.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "91f08f5dbc5c2f52973539edc14443bd",
+  "name": "Fern Digits 4",
+  "bitmapResolution": 1,
+  "md5ext": "91f08f5dbc5c2f52973539edc14443bd.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "341146d80b3c03ca9175b0c558865688",
+  "name": "Fern Digits 5",
+  "bitmapResolution": 1,
+  "md5ext": "341146d80b3c03ca9175b0c558865688.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2d91f4b212b00cf792f1153fa9caf936",
+  "name": "Fern Digits 6",
+  "bitmapResolution": 1,
+  "md5ext": "2d91f4b212b00cf792f1153fa9caf936.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "18339accf9efeabd1870561680b84217",
+  "name": "Fern Digits 7",
+  "bitmapResolution": 1,
+  "md5ext": "18339accf9efeabd1870561680b84217.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "94e8e268fdcdd5c9dd6b2eaadb9fb305",
+  "name": "Fern Digits 8",
+  "bitmapResolution": 1,
+  "md5ext": "94e8e268fdcdd5c9dd6b2eaadb9fb305.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "db5a9f20357e6c41f49db4825c950f06",
+  "name": "Fern Digits 9",
+  "bitmapResolution": 1,
+  "md5ext": "db5a9f20357e6c41f49db4825c950f06.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "62d56f18b91666a623703041531ced13",
+  "name": "Berry Letters A",
+  "bitmapResolution": 1,
+  "md5ext": "62d56f18b91666a623703041531ced13.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "3ba7e01c76ca9b9a153d711b2e1e14ca",
+  "name": "Berry Letters B",
+  "bitmapResolution": 1,
+  "md5ext": "3ba7e01c76ca9b9a153d711b2e1e14ca.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "e57b7c58a7289aef6f329143e0672505",
+  "name": "Berry Letters C",
+  "bitmapResolution": 1,
+  "md5ext": "e57b7c58a7289aef6f329143e0672505.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "df13b6c718a85f01b58001aad65bd1fd",
+  "name": "Berry Letters D",
+  "bitmapResolution": 1,
+  "md5ext": "df13b6c718a85f01b58001aad65bd1fd.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "799ad8cff6c8e26ce8b9286a4c98f3df",
+  "name": "Berry Letters E",
+  "bitmapResolution": 1,
+  "md5ext": "799ad8cff6c8e26ce8b9286a4c98f3df.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "76c484ac512290f28c9673c48546c802",
+  "name": "Berry Letters F",
+  "bitmapResolution": 1,
+  "md5ext": "76c484ac512290f28c9673c48546c802.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "76b0917fd1a849b4a353d65c36f15a1b",
+  "name": "Berry Letters G",
+  "bitmapResolution": 1,
+  "md5ext": "76b0917fd1a849b4a353d65c36f15a1b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6c86a99af506ea2c9e8f1a8c7a38cce6",
+  "name": "Berry Letters H",
+  "bitmapResolution": 1,
+  "md5ext": "6c86a99af506ea2c9e8f1a8c7a38cce6.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f15d4d67c9c5c77cabf26fc29db907cf",
+  "name": "Berry Letters I",
+  "bitmapResolution": 1,
+  "md5ext": "f15d4d67c9c5c77cabf26fc29db907cf.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "85430bc05a9531a82d590b6088722f96",
+  "name": "Berry Letters J",
+  "bitmapResolution": 1,
+  "md5ext": "85430bc05a9531a82d590b6088722f96.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "5209e6ece1167bd20367e6f43da17c73",
+  "name": "Berry Letters K",
+  "bitmapResolution": 1,
+  "md5ext": "5209e6ece1167bd20367e6f43da17c73.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "e473b8fbcee15bd3b1eb9792013179b1",
+  "name": "Berry Letters L",
+  "bitmapResolution": 1,
+  "md5ext": "e473b8fbcee15bd3b1eb9792013179b1.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "b2338a678bc6bd0efb29980e50e92743",
+  "name": "Berry Letters M",
+  "bitmapResolution": 1,
+  "md5ext": "b2338a678bc6bd0efb29980e50e92743.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "ebe4e65a9277b903981137145771d399",
+  "name": "Berry Letters N",
+  "bitmapResolution": 1,
+  "md5ext": "ebe4e65a9277b903981137145771d399.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "d12b2be6023bf7d9e9e084a4568a6199",
+  "name": "Berry Letters O",
+  "bitmapResolution": 1,
+  "md5ext": "d12b2be6023bf7d9e9e084a4568a6199.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "e0a3caca928977fd797af19453da25eb",
+  "name": "Berry Letters P",
+  "bitmapResolution": 1,
+  "md5ext": "e0a3caca928977fd797af19453da25eb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "1b208e631021f517e7b2be72ce0c5f77",
+  "name": "Berry Letters Q",
+  "bitmapResolution": 1,
+  "md5ext": "1b208e631021f517e7b2be72ce0c5f77.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2dcad7a670142d85da7f556f491de077",
+  "name": "Berry Letters R",
+  "bitmapResolution": 1,
+  "md5ext": "2dcad7a670142d85da7f556f491de077.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "b6035dcf5acdcbbc16d3c3a46f83cbef",
+  "name": "Berry Letters S",
+  "bitmapResolution": 1,
+  "md5ext": "b6035dcf5acdcbbc16d3c3a46f83cbef.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2590b2322ea6f6ae76240b0c6dd9fd27",
+  "name": "Berry Letters T",
+  "bitmapResolution": 1,
+  "md5ext": "2590b2322ea6f6ae76240b0c6dd9fd27.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6ee44aa6075e44236ec483325219f1ba",
+  "name": "Berry Letters U",
+  "bitmapResolution": 1,
+  "md5ext": "6ee44aa6075e44236ec483325219f1ba.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f1dbf1b6bc60f9670f5d2f07c90b1319",
+  "name": "Berry Letters V",
+  "bitmapResolution": 1,
+  "md5ext": "f1dbf1b6bc60f9670f5d2f07c90b1319.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "b19080b8a31c0c1950e3e90b6b5f609f",
+  "name": "Berry Letters W",
+  "bitmapResolution": 1,
+  "md5ext": "b19080b8a31c0c1950e3e90b6b5f609f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "2d4357f1ac8f3a91f2b92c024013319a",
+  "name": "Berry Letters X",
+  "bitmapResolution": 1,
+  "md5ext": "2d4357f1ac8f3a91f2b92c024013319a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "cfad6985e3bd90fe28dac8146b552deb",
+  "name": "Berry Letters Y",
+  "bitmapResolution": 1,
+  "md5ext": "cfad6985e3bd90fe28dac8146b552deb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "917d691b31c79befa868e85d3ef6a539",
+  "name": "Berry Letters Z",
+  "bitmapResolution": 1,
+  "md5ext": "917d691b31c79befa868e85d3ef6a539.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "b448d7a213e22c768f6e239dc305e956",
+  "name": "Berry Digits 0",
+  "bitmapResolution": 1,
+  "md5ext": "b448d7a213e22c768f6e239dc305e956.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "6f8a57160bd2060d17a60d04ea1fa483",
+  "name": "Berry Digits 1",
+  "bitmapResolution": 1,
+  "md5ext": "6f8a57160bd2060d17a60d04ea1fa483.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "5b4cd217fc439cb7d5be96adb220f499",
+  "name": "Berry Digits 2",
+  "bitmapResolution": 1,
+  "md5ext": "5b4cd217fc439cb7d5be96adb220f499.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "f6670e02b6339f6c16ef9179b1683e9c",
+  "name": "Berry Digits 3",
+  "bitmapResolution": 1,
+  "md5ext": "f6670e02b6339f6c16ef9179b1683e9c.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "42f84c059c10b73436dc441ff9951ba2",
+  "name": "Berry Digits 4",
+  "bitmapResolution": 1,
+  "md5ext": "42f84c059c10b73436dc441ff9951ba2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "fc71a5a1716aba19111204aba6ecbbe2",
+  "name": "Berry Digits 5",
+  "bitmapResolution": 1,
+  "md5ext": "fc71a5a1716aba19111204aba6ecbbe2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "8c52a4219f5a42313988ae8a8e04ef8e",
+  "name": "Berry Digits 6",
+  "bitmapResolution": 1,
+  "md5ext": "8c52a4219f5a42313988ae8a8e04ef8e.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "9f7f5b88c1b8bb28506d0ad20cea9b7d",
+  "name": "Berry Digits 7",
+  "bitmapResolution": 1,
+  "md5ext": "9f7f5b88c1b8bb28506d0ad20cea9b7d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "bb05851605d2d3c280e57a081798a2b2",
+  "name": "Berry Digits 8",
+  "bitmapResolution": 1,
+  "md5ext": "bb05851605d2d3c280e57a081798a2b2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "b058a61a4f6c6f6ce7d1b6fde822bb21",
+  "name": "Berry Digits 9",
+  "bitmapResolution": 1,
+  "md5ext": "b058a61a4f6c6f6ce7d1b6fde822bb21.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 24,
+  "rotationCenterY": 24,
+  "tags": [
+   "learning"
+  ]
+ },
+ {
+  "assetId": "90404790a971e79aa6deaa052a55d0d3",
+  "name": "Ruby Energy 0",
+  "bitmapResolution": 1,
+  "md5ext": "90404790a971e79aa6deaa052a55d0d3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "a70f5a2e1705dfeb79a0b51c0e0cd074",
+  "name": "Ruby Energy 1",
+  "bitmapResolution": 1,
+  "md5ext": "a70f5a2e1705dfeb79a0b51c0e0cd074.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "e2bb91fea6ca516c779a2db44be6bba9",
+  "name": "Ruby Energy 2",
+  "bitmapResolution": 1,
+  "md5ext": "e2bb91fea6ca516c779a2db44be6bba9.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "5d95d32979e23fecc9178a5348b573f8",
+  "name": "Ruby Energy 3",
+  "bitmapResolution": 1,
+  "md5ext": "5d95d32979e23fecc9178a5348b573f8.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "3e569c4ddd28f1ef5b9e7f996b32e367",
+  "name": "Ruby Energy 4",
+  "bitmapResolution": 1,
+  "md5ext": "3e569c4ddd28f1ef5b9e7f996b32e367.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "c0c459fdb137f0988401be6709339b0a",
+  "name": "Ruby Energy 5",
+  "bitmapResolution": 1,
+  "md5ext": "c0c459fdb137f0988401be6709339b0a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "bd2775151c4dddbe775c649630a0247a",
+  "name": "Ruby Energy 6",
+  "bitmapResolution": 1,
+  "md5ext": "bd2775151c4dddbe775c649630a0247a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "1b4d6cfc2631ee29240443f0735836e6",
+  "name": "Ruby Energy 7",
+  "bitmapResolution": 1,
+  "md5ext": "1b4d6cfc2631ee29240443f0735836e6.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "789a39bf598f0e497d0ffdd2ffaf669b",
+  "name": "Ruby Energy 8",
+  "bitmapResolution": 1,
+  "md5ext": "789a39bf598f0e497d0ffdd2ffaf669b.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "9d4b10e72140f552b7d01e787c04f732",
+  "name": "Ruby Energy 9",
+  "bitmapResolution": 1,
+  "md5ext": "9d4b10e72140f552b7d01e787c04f732.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "266fe1d19bd7ddb844499ff170f0d6f2",
+  "name": "Ruby Energy 10",
+  "bitmapResolution": 1,
+  "md5ext": "266fe1d19bd7ddb844499ff170f0d6f2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "90404790a971e79aa6deaa052a55d0d3",
+  "name": "Azure Energy 0",
+  "bitmapResolution": 1,
+  "md5ext": "90404790a971e79aa6deaa052a55d0d3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "c09a1432753db3c8f38fab8f315b7de3",
+  "name": "Azure Energy 1",
+  "bitmapResolution": 1,
+  "md5ext": "c09a1432753db3c8f38fab8f315b7de3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "8e770f2872507554d37552e678245394",
+  "name": "Azure Energy 2",
+  "bitmapResolution": 1,
+  "md5ext": "8e770f2872507554d37552e678245394.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "b66ca7d2b6e7d4a5000ecba8e32dcbbe",
+  "name": "Azure Energy 3",
+  "bitmapResolution": 1,
+  "md5ext": "b66ca7d2b6e7d4a5000ecba8e32dcbbe.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "9d5e56f9d3ec1d7364c97090ec0f6cfa",
+  "name": "Azure Energy 4",
+  "bitmapResolution": 1,
+  "md5ext": "9d5e56f9d3ec1d7364c97090ec0f6cfa.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "526cfbb6a1c689797537b80ab040bfff",
+  "name": "Azure Energy 5",
+  "bitmapResolution": 1,
+  "md5ext": "526cfbb6a1c689797537b80ab040bfff.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "620d537580ee6210287f488162c65ccb",
+  "name": "Azure Energy 6",
+  "bitmapResolution": 1,
+  "md5ext": "620d537580ee6210287f488162c65ccb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "923455dc323b0c5542e63ab0f3b6e5c0",
+  "name": "Azure Energy 7",
+  "bitmapResolution": 1,
+  "md5ext": "923455dc323b0c5542e63ab0f3b6e5c0.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "abb87cfba5b920769f6d1257533beac6",
+  "name": "Azure Energy 8",
+  "bitmapResolution": 1,
+  "md5ext": "abb87cfba5b920769f6d1257533beac6.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "0be763a589d94fae88cf6dcb50c0e0a2",
+  "name": "Azure Energy 9",
+  "bitmapResolution": 1,
+  "md5ext": "0be763a589d94fae88cf6dcb50c0e0a2.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "b644d08a0ad0462ab527f1aac44ce20f",
+  "name": "Azure Energy 10",
+  "bitmapResolution": 1,
+  "md5ext": "b644d08a0ad0462ab527f1aac44ce20f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "90404790a971e79aa6deaa052a55d0d3",
+  "name": "Jade Energy 0",
+  "bitmapResolution": 1,
+  "md5ext": "90404790a971e79aa6deaa052a55d0d3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "4744c521e989b5d3aa483bb785f165db",
+  "name": "Jade Energy 1",
+  "bitmapResolution": 1,
+  "md5ext": "4744c521e989b5d3aa483bb785f165db.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "7e9a1496294bf8e94af2a4beeae8f7bb",
+  "name": "Jade Energy 2",
+  "bitmapResolution": 1,
+  "md5ext": "7e9a1496294bf8e94af2a4beeae8f7bb.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "7081c00ca2462ad2fc590f59c0793956",
+  "name": "Jade Energy 3",
+  "bitmapResolution": 1,
+  "md5ext": "7081c00ca2462ad2fc590f59c0793956.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "336205f11fcb0755456a2c2793d3e3c5",
+  "name": "Jade Energy 4",
+  "bitmapResolution": 1,
+  "md5ext": "336205f11fcb0755456a2c2793d3e3c5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "679f9c990a51c8b6d09532089da9bde5",
+  "name": "Jade Energy 5",
+  "bitmapResolution": 1,
+  "md5ext": "679f9c990a51c8b6d09532089da9bde5.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "4da64d4957526ef76d913b0e8ac3f315",
+  "name": "Jade Energy 6",
+  "bitmapResolution": 1,
+  "md5ext": "4da64d4957526ef76d913b0e8ac3f315.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "254407a751287852729a96f2d502b491",
+  "name": "Jade Energy 7",
+  "bitmapResolution": 1,
+  "md5ext": "254407a751287852729a96f2d502b491.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "51bbe77f8fa42e56169c808afd8fa95f",
+  "name": "Jade Energy 8",
+  "bitmapResolution": 1,
+  "md5ext": "51bbe77f8fa42e56169c808afd8fa95f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "072f99d558d9fe7980b405cf488e8e76",
+  "name": "Jade Energy 9",
+  "bitmapResolution": 1,
+  "md5ext": "072f99d558d9fe7980b405cf488e8e76.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "6f678803e714f1c6571bfaf615932443",
+  "name": "Jade Energy 10",
+  "bitmapResolution": 1,
+  "md5ext": "6f678803e714f1c6571bfaf615932443.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "90404790a971e79aa6deaa052a55d0d3",
+  "name": "Topaz Energy 0",
+  "bitmapResolution": 1,
+  "md5ext": "90404790a971e79aa6deaa052a55d0d3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "8087027d18f98a8731e1dee6a5f5781d",
+  "name": "Topaz Energy 1",
+  "bitmapResolution": 1,
+  "md5ext": "8087027d18f98a8731e1dee6a5f5781d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "c4315714bc1c7498acd731f9868fdf9a",
+  "name": "Topaz Energy 2",
+  "bitmapResolution": 1,
+  "md5ext": "c4315714bc1c7498acd731f9868fdf9a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "bc23e09b29a4230e8d490f824be88467",
+  "name": "Topaz Energy 3",
+  "bitmapResolution": 1,
+  "md5ext": "bc23e09b29a4230e8d490f824be88467.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "277332b02f7c9bb4864c5a9c2173be94",
+  "name": "Topaz Energy 4",
+  "bitmapResolution": 1,
+  "md5ext": "277332b02f7c9bb4864c5a9c2173be94.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "657989412dda726bd88477c8e8f95760",
+  "name": "Topaz Energy 5",
+  "bitmapResolution": 1,
+  "md5ext": "657989412dda726bd88477c8e8f95760.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "e4a4d58c963aeb872875104f541c8000",
+  "name": "Topaz Energy 6",
+  "bitmapResolution": 1,
+  "md5ext": "e4a4d58c963aeb872875104f541c8000.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "2d9e32e1f5d8b9e3e1e86fee12951275",
+  "name": "Topaz Energy 7",
+  "bitmapResolution": 1,
+  "md5ext": "2d9e32e1f5d8b9e3e1e86fee12951275.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "78892cf42cc7ef89612636e7558b1365",
+  "name": "Topaz Energy 8",
+  "bitmapResolution": 1,
+  "md5ext": "78892cf42cc7ef89612636e7558b1365.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "edc9fd69feda3ecbf6901c0e004c2999",
+  "name": "Topaz Energy 9",
+  "bitmapResolution": 1,
+  "md5ext": "edc9fd69feda3ecbf6901c0e004c2999.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
+  ]
+ },
+ {
+  "assetId": "fdbd1cc49d98c7694c9214de112c3405",
+  "name": "Topaz Energy 10",
+  "bitmapResolution": 1,
+  "md5ext": "fdbd1cc49d98c7694c9214de112c3405.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 66,
+  "rotationCenterY": 14,
+  "tags": [
+   "games"
   ]
  }
 ]

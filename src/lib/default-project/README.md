@@ -1,3 +1,1 @@
-`dango-cat.svg` was created by https://scratch.mit.edu/users/littlebunny06/ 🍡🐱
-
-If `default-project.sb3` is replaced with a non-empty file, it will be used instead of the costumes.
+Pixel Camp loads its default scene and otter from scripts/pixel-camp. Run node scripts/make-library.mjs after editing them to refresh art.json. A nonempty override-default-project.sb3 still takes priority.

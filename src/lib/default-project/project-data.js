@@ -1,3 +1,4 @@
+import art from './art.json';
 import {defineMessages} from 'react-intl';
 import sharedMessages from '../shared-messages';
 
@@ -38,12 +39,8 @@ const projectData = translateFunction => {
                 currentCostume: 0,
                 costumes: [
                     {
-                        assetId: 'ce647809f4091cd5f9a98fff340b9125',
-                        name: translator(messages.backdrop, {index: 1}),
-                        md5ext: 'ce647809f4091cd5f9a98fff340b9125.svg',
-                        dataFormat: 'svg',
-                        rotationCenterX: 240,
-                        rotationCenterY: 180
+                        ...art.scene,
+                        name: translator(messages.backdrop, {index: 1})
                     }
                 ],
                 sounds: [],
@@ -60,20 +57,15 @@ const projectData = translateFunction => {
                 currentCostume: 0,
                 costumes: [
                     {
-                        assetId: 'c02f893fd25bf00b273edf3b276d4419',
-                        name: translator(messages.costume, {index: 1}),
-                        bitmapResolution: 1,
-                        md5ext: 'c02f893fd25bf00b273edf3b276d4419.svg',
-                        dataFormat: 'svg',
-                        rotationCenterX: 50,
-                        rotationCenterY: 58
+                        ...art.otter,
+                        name: translator(messages.costume, {index: 1})
                     }
                 ],
                 sounds: [],
                 volume: 100,
                 visible: true,
                 x: 0,
-                y: 0,
+                y: -75,
                 size: 100,
                 direction: 90,
                 draggable: false,

@@ -1,0 +1,20 @@
+{
+    "scene": {
+        "assetId": "5c267e43930b366bd46065a184a3b434",
+        "name": "Camp Day",
+        "bitmapResolution": 2,
+        "md5ext": "5c267e43930b366bd46065a184a3b434.png",
+        "dataFormat": "png",
+        "rotationCenterX": 480,
+        "rotationCenterY": 360
+    },
+    "otter": {
+        "assetId": "f1071f3324a762a4d3a55a16c80dfee4",
+        "name": "a",
+        "bitmapResolution": 1,
+        "md5ext": "f1071f3324a762a4d3a55a16c80dfee4.svg",
+        "dataFormat": "svg",
+        "rotationCenterX": 50,
+        "rotationCenterY": 58
+    }
+}

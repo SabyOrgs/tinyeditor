@@ -1,8 +1,8 @@
 import projectData from './project-data';
 
 import overrideDefaultProject from '!!arraybuffer-loader!./override-default-project.sb3';
-import backdrop from '!!raw-loader!./backdrop.svg';
-import costume1 from '!!raw-loader!./otter.svg';
+import backdrop from '!!arraybuffer-loader!../../../scripts/pixel-camp/Camp Day.png';
+import costume1 from '!!raw-loader!../../../scripts/pixel-camp/Otter-a.svg';
 import {TextEncoder} from '../tw-text-encoder';
 
 const defaultProject = translator => {
@@ -30,12 +30,12 @@ const defaultProject = translator => {
         dataFormat: 'JSON',
         data: JSON.stringify(projectJson)
     }, {
-        id: 'ce647809f4091cd5f9a98fff340b9125',
-        assetType: 'ImageVector',
-        dataFormat: 'SVG',
-        data: encoder.encode(backdrop)
+        id: projectJson.targets[0].costumes[0].assetId,
+        assetType: 'ImageBitmap',
+        dataFormat: 'PNG',
+        data: new Uint8Array(backdrop)
     }, {
-        id: 'c02f893fd25bf00b273edf3b276d4419',
+        id: projectJson.targets[1].costumes[0].assetId,
         assetType: 'ImageVector',
         dataFormat: 'SVG',
         data: encoder.encode(costume1)

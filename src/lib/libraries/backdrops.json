@@ -1,312 +1,324 @@
 [
  {
-  "assetId": "cb952226e945e96c61cf23384969c69a",
+  "assetId": "5c267e43930b366bd46065a184a3b434",
   "name": "Camp Day",
-  "bitmapResolution": 1,
-  "md5ext": "cb952226e945e96c61cf23384969c69a.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "5c267e43930b366bd46065a184a3b434.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "65b39c9f1ab7c3ce2aa10d47c807fe99",
+  "assetId": "1dea465dc7aa3942f5e1a49bb170ee1c",
   "name": "Camp Night",
-  "bitmapResolution": 1,
-  "md5ext": "65b39c9f1ab7c3ce2aa10d47c807fe99.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "1dea465dc7aa3942f5e1a49bb170ee1c.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "21536e0093d134323f83ce649e4a3371",
+  "assetId": "9c7768d2091c4eb680bf91405dac8ab0",
   "name": "Sunset",
-  "bitmapResolution": 1,
-  "md5ext": "21536e0093d134323f83ce649e4a3371.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "9c7768d2091c4eb680bf91405dac8ab0.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "afa372c1160600c52077447d32501043",
+  "assetId": "1e323c6f86c0bcbd5ae06405b16f101c",
   "name": "Forest",
-  "bitmapResolution": 1,
-  "md5ext": "afa372c1160600c52077447d32501043.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "1e323c6f86c0bcbd5ae06405b16f101c.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "38c41d69343a9bbb34c10fa9656ef13d",
+  "assetId": "42d9318dc8fa5097b9c7b96faf381941",
   "name": "Lake",
-  "bitmapResolution": 1,
-  "md5ext": "38c41d69343a9bbb34c10fa9656ef13d.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "42d9318dc8fa5097b9c7b96faf381941.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "7d3ded07164865c265b49655b0b4c221",
+  "assetId": "92d86e4130014a7bd671d1418fb7584f",
   "name": "Mountain",
-  "bitmapResolution": 1,
-  "md5ext": "7d3ded07164865c265b49655b0b4c221.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "92d86e4130014a7bd671d1418fb7584f.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "0c338b7c714ab0c720313c8f496e28d7",
+  "assetId": "ec841fa96f7b4d9dc004547dcf0f533d",
   "name": "Cave",
-  "bitmapResolution": 1,
-  "md5ext": "0c338b7c714ab0c720313c8f496e28d7.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "ec841fa96f7b4d9dc004547dcf0f533d.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "212556d57eeab9616b6c3844649f0e04",
+  "assetId": "476a8bd1f7764190822df91dcb3e3860",
   "name": "Meadow",
-  "bitmapResolution": 1,
-  "md5ext": "212556d57eeab9616b6c3844649f0e04.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "476a8bd1f7764190822df91dcb3e3860.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "25ea60459054d97b139aa340e1c531f3",
+  "assetId": "4a3b50ae3af713089eb938824c176a4d",
   "name": "Snow",
-  "bitmapResolution": 1,
-  "md5ext": "25ea60459054d97b139aa340e1c531f3.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "4a3b50ae3af713089eb938824c176a4d.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "11432ceb04b81684e4529cdaf70b7d21",
+  "assetId": "38916e92329a883e733abb1dc0a32f27",
   "name": "Beach",
-  "bitmapResolution": 1,
-  "md5ext": "11432ceb04b81684e4529cdaf70b7d21.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "38916e92329a883e733abb1dc0a32f27.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "6c089931cc5fafc78893877d9f58a218",
+  "assetId": "756f42286357eb512f60ecf8d1dd4f02",
   "name": "Space",
-  "bitmapResolution": 1,
-  "md5ext": "6c089931cc5fafc78893877d9f58a218.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "756f42286357eb512f60ecf8d1dd4f02.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "422abf116218328182c72191355c8b2e",
+  "assetId": "0b4db2a9d4979115f2d38a2112fb9e81",
   "name": "Lodge",
-  "bitmapResolution": 1,
-  "md5ext": "422abf116218328182c72191355c8b2e.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "0b4db2a9d4979115f2d38a2112fb9e81.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "73185bd7e93665f116533dc219d0c8d8",
+  "assetId": "d43a92cd10d3756a67ecb02b033397a0",
   "name": "Stage Lights",
-  "bitmapResolution": 1,
-  "md5ext": "73185bd7e93665f116533dc219d0c8d8.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "d43a92cd10d3756a67ecb02b033397a0.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "330d9de005e947a3b00884edbcbe455f",
+  "assetId": "74887b1b71af24b4e9c317f385ac33b8",
   "name": "River",
-  "bitmapResolution": 1,
-  "md5ext": "330d9de005e947a3b00884edbcbe455f.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "74887b1b71af24b4e9c317f385ac33b8.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "13dfd20c12c8f2aaab144364dcda0a11",
+  "assetId": "40cf16ee0443b199830672f6f876d0d9",
   "name": "Bridge",
-  "bitmapResolution": 1,
-  "md5ext": "13dfd20c12c8f2aaab144364dcda0a11.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "40cf16ee0443b199830672f6f876d0d9.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "85d4ac8d01853e066e32e3e68adf39c8",
+  "assetId": "41bc955d8d4b8ffd1d284ba25d858f71",
   "name": "Desert",
-  "bitmapResolution": 1,
-  "md5ext": "85d4ac8d01853e066e32e3e68adf39c8.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "41bc955d8d4b8ffd1d284ba25d858f71.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "75180a3aeabba980dd32c731515539fe",
+  "assetId": "17d9ea369c5d7a9a2e97ca18171ab90a",
   "name": "Rainy Day",
-  "bitmapResolution": 1,
-  "md5ext": "75180a3aeabba980dd32c731515539fe.svg",
-  "dataFormat": "svg",
-  "rotationCenterX": 240,
-  "rotationCenterY": 180,
+  "bitmapResolution": 2,
+  "md5ext": "17d9ea369c5d7a9a2e97ca18171ab90a.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]
  },
  {
-  "assetId": "067c8b181877ffd2dc1cfee20205e969",
+  "assetId": "697c5892b144c92c97acbaab9ecbac11",
   "name": "Paper",
   "bitmapResolution": 1,
-  "md5ext": "067c8b181877ffd2dc1cfee20205e969.svg",
+  "md5ext": "697c5892b144c92c97acbaab9ecbac11.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "b74aa19f7bf0ec699a7b435ad47435fd",
+  "assetId": "9d8ddd211052f9f5b22f7d96878eb7a1",
   "name": "Grid",
   "bitmapResolution": 1,
-  "md5ext": "b74aa19f7bf0ec699a7b435ad47435fd.svg",
+  "md5ext": "9d8ddd211052f9f5b22f7d96878eb7a1.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "ce647809f4091cd5f9a98fff340b9125",
+  "assetId": "b9e768a180b697f409b26e882b6a6469",
   "name": "Plain Cream",
   "bitmapResolution": 1,
-  "md5ext": "ce647809f4091cd5f9a98fff340b9125.svg",
+  "md5ext": "b9e768a180b697f409b26e882b6a6469.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "b36995343fd92ec505973b471e70faa4",
+  "assetId": "d3aa204eacb4d1f5bf2ab82867fbb7b0",
   "name": "Plain Sky",
   "bitmapResolution": 1,
-  "md5ext": "b36995343fd92ec505973b471e70faa4.svg",
+  "md5ext": "d3aa204eacb4d1f5bf2ab82867fbb7b0.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "4b66ebb74384a17c6bd191a50415d277",
+  "assetId": "d7b714fc911520667b53bb3569120c13",
   "name": "Plain Navy",
   "bitmapResolution": 1,
-  "md5ext": "4b66ebb74384a17c6bd191a50415d277.svg",
+  "md5ext": "d7b714fc911520667b53bb3569120c13.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "2fe527ac2f81301fdf28e714832fdcf7",
+  "assetId": "a49f7972f21c7404eb525615aaa964f6",
   "name": "Title",
   "bitmapResolution": 1,
-  "md5ext": "2fe527ac2f81301fdf28e714832fdcf7.svg",
+  "md5ext": "a49f7972f21c7404eb525615aaa964f6.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "734d1baf84e421537aa5fc22596f1467",
+  "assetId": "59c046be21a38b2060342fc4b7f04d2a",
   "name": "You Win",
   "bitmapResolution": 1,
-  "md5ext": "734d1baf84e421537aa5fc22596f1467.svg",
+  "md5ext": "59c046be21a38b2060342fc4b7f04d2a.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "a53eb10b6f44da77d6840e1864ec9d09",
+  "assetId": "ccf9c6500c36d312173666cc7b9d92c9",
   "name": "Game Over",
   "bitmapResolution": 1,
-  "md5ext": "a53eb10b6f44da77d6840e1864ec9d09.svg",
+  "md5ext": "ccf9c6500c36d312173666cc7b9d92c9.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
   "tags": [
-   "outdoors"
+   "studio"
   ]
  },
  {
-  "assetId": "7b6d565739f59b68e62e8bba23278bac",
+  "assetId": "08cd6e2c16e13f805ceaa49fe5020c80",
   "name": "Help",
   "bitmapResolution": 1,
-  "md5ext": "7b6d565739f59b68e62e8bba23278bac.svg",
+  "md5ext": "08cd6e2c16e13f805ceaa49fe5020c80.svg",
   "dataFormat": "svg",
   "rotationCenterX": 240,
   "rotationCenterY": 180,
+  "tags": [
+   "studio"
+  ]
+ },
+ {
+  "assetId": "112e3911bb55788825162ad4cb04b5b2",
+  "name": "Autumn Falls",
+  "bitmapResolution": 2,
+  "md5ext": "112e3911bb55788825162ad4cb04b5b2.png",
+  "dataFormat": "png",
+  "rotationCenterX": 480,
+  "rotationCenterY": 360,
   "tags": [
    "outdoors"
   ]

@@ -7,6 +7,7 @@
  */
 import VM from 'scratch-vm';
 import Renderer from 'scratch-render';
+import {BitmapAdapter} from '@turbowarp/scratch-svg-renderer';
 import dispatch from 'scratch-vm/src/dispatch/central-dispatch';
 import {limitExtensions} from './extensions';
 
@@ -123,6 +124,8 @@ class Runner {
         this.canvas = document.createElement('canvas');
         this.vm.attachRenderer(new Renderer(this.canvas));
         this.vm.attachStorage(this.options.storage);
+        // Without this, a project with a PNG or JPG picture cannot be opened for checking.
+        this.vm.attachV2BitmapAdapter(new BitmapAdapter());
         this.vm.setCompatibilityMode(true);
         // The interpreter sends every block through its primitive, so blocks can be counted.
         this.vm.setCompilerOptions({enabled: false});
