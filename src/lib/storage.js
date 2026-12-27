@@ -55,7 +55,9 @@ class Storage extends ScratchStorage {
         this.assetHost = assetHost;
     }
     getAssetGetConfig (asset) {
-        return `${process.env.ROOT}library/${asset.assetId}.${asset.dataFormat}`;
+        // The fetch worker runs from a blob: URL, where a relative address can't be resolved.
+        const path = `${process.env.ROOT}library/${asset.assetId}.${asset.dataFormat}`;
+        return new URL(path, document.baseURI).href;
     }
     getAssetCreateConfig (asset) {
         return {
