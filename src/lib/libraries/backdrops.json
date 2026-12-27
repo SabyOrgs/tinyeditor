@@ -1,0 +1,314 @@
+[
+ {
+  "assetId": "cb952226e945e96c61cf23384969c69a",
+  "name": "Camp Day",
+  "bitmapResolution": 1,
+  "md5ext": "cb952226e945e96c61cf23384969c69a.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "65b39c9f1ab7c3ce2aa10d47c807fe99",
+  "name": "Camp Night",
+  "bitmapResolution": 1,
+  "md5ext": "65b39c9f1ab7c3ce2aa10d47c807fe99.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "21536e0093d134323f83ce649e4a3371",
+  "name": "Sunset",
+  "bitmapResolution": 1,
+  "md5ext": "21536e0093d134323f83ce649e4a3371.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "afa372c1160600c52077447d32501043",
+  "name": "Forest",
+  "bitmapResolution": 1,
+  "md5ext": "afa372c1160600c52077447d32501043.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "38c41d69343a9bbb34c10fa9656ef13d",
+  "name": "Lake",
+  "bitmapResolution": 1,
+  "md5ext": "38c41d69343a9bbb34c10fa9656ef13d.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "7d3ded07164865c265b49655b0b4c221",
+  "name": "Mountain",
+  "bitmapResolution": 1,
+  "md5ext": "7d3ded07164865c265b49655b0b4c221.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "0c338b7c714ab0c720313c8f496e28d7",
+  "name": "Cave",
+  "bitmapResolution": 1,
+  "md5ext": "0c338b7c714ab0c720313c8f496e28d7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "212556d57eeab9616b6c3844649f0e04",
+  "name": "Meadow",
+  "bitmapResolution": 1,
+  "md5ext": "212556d57eeab9616b6c3844649f0e04.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "25ea60459054d97b139aa340e1c531f3",
+  "name": "Snow",
+  "bitmapResolution": 1,
+  "md5ext": "25ea60459054d97b139aa340e1c531f3.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "11432ceb04b81684e4529cdaf70b7d21",
+  "name": "Beach",
+  "bitmapResolution": 1,
+  "md5ext": "11432ceb04b81684e4529cdaf70b7d21.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "6c089931cc5fafc78893877d9f58a218",
+  "name": "Space",
+  "bitmapResolution": 1,
+  "md5ext": "6c089931cc5fafc78893877d9f58a218.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "422abf116218328182c72191355c8b2e",
+  "name": "Lodge",
+  "bitmapResolution": 1,
+  "md5ext": "422abf116218328182c72191355c8b2e.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "73185bd7e93665f116533dc219d0c8d8",
+  "name": "Stage Lights",
+  "bitmapResolution": 1,
+  "md5ext": "73185bd7e93665f116533dc219d0c8d8.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "330d9de005e947a3b00884edbcbe455f",
+  "name": "River",
+  "bitmapResolution": 1,
+  "md5ext": "330d9de005e947a3b00884edbcbe455f.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "13dfd20c12c8f2aaab144364dcda0a11",
+  "name": "Bridge",
+  "bitmapResolution": 1,
+  "md5ext": "13dfd20c12c8f2aaab144364dcda0a11.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "85d4ac8d01853e066e32e3e68adf39c8",
+  "name": "Desert",
+  "bitmapResolution": 1,
+  "md5ext": "85d4ac8d01853e066e32e3e68adf39c8.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "75180a3aeabba980dd32c731515539fe",
+  "name": "Rainy Day",
+  "bitmapResolution": 1,
+  "md5ext": "75180a3aeabba980dd32c731515539fe.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "067c8b181877ffd2dc1cfee20205e969",
+  "name": "Paper",
+  "bitmapResolution": 1,
+  "md5ext": "067c8b181877ffd2dc1cfee20205e969.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "b74aa19f7bf0ec699a7b435ad47435fd",
+  "name": "Grid",
+  "bitmapResolution": 1,
+  "md5ext": "b74aa19f7bf0ec699a7b435ad47435fd.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "ce647809f4091cd5f9a98fff340b9125",
+  "name": "Plain Cream",
+  "bitmapResolution": 1,
+  "md5ext": "ce647809f4091cd5f9a98fff340b9125.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "b36995343fd92ec505973b471e70faa4",
+  "name": "Plain Sky",
+  "bitmapResolution": 1,
+  "md5ext": "b36995343fd92ec505973b471e70faa4.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "4b66ebb74384a17c6bd191a50415d277",
+  "name": "Plain Navy",
+  "bitmapResolution": 1,
+  "md5ext": "4b66ebb74384a17c6bd191a50415d277.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "2fe527ac2f81301fdf28e714832fdcf7",
+  "name": "Title",
+  "bitmapResolution": 1,
+  "md5ext": "2fe527ac2f81301fdf28e714832fdcf7.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "734d1baf84e421537aa5fc22596f1467",
+  "name": "You Win",
+  "bitmapResolution": 1,
+  "md5ext": "734d1baf84e421537aa5fc22596f1467.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "a53eb10b6f44da77d6840e1864ec9d09",
+  "name": "Game Over",
+  "bitmapResolution": 1,
+  "md5ext": "a53eb10b6f44da77d6840e1864ec9d09.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ },
+ {
+  "assetId": "7b6d565739f59b68e62e8bba23278bac",
+  "name": "Help",
+  "bitmapResolution": 1,
+  "md5ext": "7b6d565739f59b68e62e8bba23278bac.svg",
+  "dataFormat": "svg",
+  "rotationCenterX": 240,
+  "rotationCenterY": 180,
+  "tags": [
+   "outdoors"
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Open source - TinyCodeCamp editor</title>
+  <style>body{font:16px/1.6 sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#14233A;background:#fff}</style></head>
+  <body>
+    <h1>This editor is open source</h1>
+    <p>The TinyCodeCamp editor is free software under the GNU General Public License, version 3. You may use, study, change and share it under that licence. It comes with no warranty.</p>
+    <% if (htmlWebpackPlugin.options.repository) { %><p>Source of this exact version: <a href="<%= htmlWebpackPlugin.options.repository %>/tree/<%= htmlWebpackPlugin.options.commit %>"><%= htmlWebpackPlugin.options.commit %></a></p><% } else { %><p>Build: <%= htmlWebpackPlugin.options.commit %></p><% } %>
+    <h2>Credits</h2>
+    <p>It is a modified version of <a href="https://github.com/TurboWarp/scratch-gui">TurboWarp</a>, copyright its contributors, which is itself based on software from the Scratch project, copyright Massachusetts Institute of Technology. TinyCodeCamp is not affiliated with or endorsed by TurboWarp, Scratch, the Scratch Team or the Scratch Foundation.</p>
+    <p>The sprites, backdrops and sounds in the library are original TinyCodeCamp work under the same licence.</p>
+  </body>
+</html>
