@@ -7,6 +7,7 @@ TinyCodeCamp is not affiliated with TurboWarp, Scratch, the Scratch Team or the 
 ## What was changed
 
 - `src/academy/`: the page, message bridge, check runner, palette filter, custom blocks and phone layout.
+- `src/academy/snap.js`: a dragged block goes to the hole, mouth or stack under the pointer. `scratch-blocks` alone measures from the block's left edge.
 - The menu bar, extension gallery, cloud variables, packager, addons and every request to an outside host are gone. Only Pen and Music remain.
 - The sprite, backdrop and sound libraries are replaced by original files made by `scripts/make-library.mjs`.
 

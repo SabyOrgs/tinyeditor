@@ -21,6 +21,8 @@ class Bridge {
         this.quiet = true;
         this.lastActivity = 0;
         this.changeTimer = null;
+        this.changes = 0;
+        this.told = 0;
     }
 
     /** The host page's origin must be on the build-time list. */
@@ -66,10 +68,19 @@ class Bridge {
         this.host.postMessage({v: 1, id, type, payload}, this.hostOrigin, transfer);
     }
 
+    /** The first change is told at once, so the page never says "Saved" while one is waiting. The rest are grouped. */
     changed () {
         if (this.quiet) return;
-        clearTimeout(this.changeTimer);
-        this.changeTimer = setTimeout(() => this.send('changed'), 250);
+        this.changes++;
+        if (!this.changeTimer) this.tellChanges();
+    }
+
+    tellChanges () {
+        this.changeTimer = null;
+        if (this.told === this.changes) return;
+        this.told = this.changes;
+        this.send('changed', {changes: this.changes});
+        this.changeTimer = setTimeout(() => this.tellChanges(), 250);
     }
 
     async receive (event) {
@@ -140,9 +151,15 @@ class Bridge {
     }
 
     async exportProject (id) {
-        const project = await this.vm.saveProjectSb3('arraybuffer');
+        // The project is read right here, so it holds every change up to this number and none after it.
+        const saving = this.vm.saveProjectSb3('arraybuffer');
+        const changes = this.changes;
+        this.told = changes;
+        clearTimeout(this.changeTimer);
+        this.changeTimer = null;
+        const project = await saving;
         const thumbnail = await this.snapshot();
-        this.send('exported', {project, thumbnail}, id, [project]);
+        this.send('exported', {project, thumbnail, changes}, id, [project]);
     }
 
     /** Every "define" script in the project, for admins who build blocks from other blocks. */
