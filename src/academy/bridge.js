@@ -195,19 +195,30 @@ class Bridge {
         return found;
     }
 
-    /** Use a normal undoable Blockly edit, and reject a stale suggestion if the child edited the script. */
-    async joinAnswer ({sprite, ask, branch}) {
+    /** Validate the entire suggestion before making one undoable workspace edit. */
+    async joinAnswer ({sprite, links}) {
         const vm = this.vm;
+        const target = vm.editingTarget;
         const gap = questionGap(projectModel(vm), sprite);
-        if (!gap || gap.ask !== ask || gap.branch !== branch || vm.editingTarget.getName() !== sprite) return false;
-        const ws = window.ScratchBlocks && window.ScratchBlocks.getMainWorkspace();
-        const first = ws && ws.getBlockById(ask);
-        const second = ws && ws.getBlockById(branch);
-        if (!first || !second || first.getNextBlock() || second.getParent() || ws.isDragging()) return false;
-        first.nextConnection.connect(second.previousConnection);
-        // Blockly delivers the move to the VM on its next event flush.
+        if (!gap || !target || target.getName() !== sprite || !Array.isArray(links) ||
+            gap.links.length !== links.length ||
+            gap.links.some(({from, to}, i) => links[i].from !== from || links[i].to !== to)) return false;
+        const Blockly = window.ScratchBlocks;
+        const ws = Blockly && Blockly.getMainWorkspace();
+        if (!ws || ws.isDragging()) return false;
+        const pairs = gap.links.map(({from, to}) => [ws.getBlockById(from), ws.getBlockById(to)]);
+        if (pairs.some(([a, b]) => !a || !b || !a.nextConnection || !b.previousConnection ||
+            a.getNextBlock() || b.getParent())) return false;
+        const group = Blockly.Events.getGroup();
+        Blockly.Events.setGroup(true);
+        try {
+            for (const [a, b] of pairs) a.nextConnection.connect(b.previousConnection);
+        } finally {
+            Blockly.Events.setGroup(group);
+        }
+        // Blockly delivers all moves to the VM on its next event flush.
         await new Promise(resolve => setTimeout(resolve, 0));
-        return vm.editingTarget.blocks.getBlock(ask).next === branch;
+        return gap.links.every(({from, to}) => target.blocks.getBlock(from).next === to);
     }
 
     async check (definition, id) {

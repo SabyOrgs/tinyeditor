@@ -89,21 +89,53 @@ export const staticCheck = (project, c) => {
     }
 };
 
-/** Offer a join only for a single unfinished ask and a single loose answer branch with another ask. */
+/** Follow the outer stack only. A question inside a branch is not an attachment point. */
+const tail = (blocks, id) => {
+    const seen = new Set();
+    while (blocks[id] && blocks[id].next) {
+        if (seen.has(id)) return null;
+        seen.add(id);
+        id = blocks[id].next;
+    }
+    return blocks[id] ? id : null;
+};
+
+const isAsk = block => block.opcode === 'sensing_askandwait';
+
+/** A branch leading to another question comes before the final answer. Never guess between peers. */
 export const questionGap = (project, sprite) => {
     const gaps = [];
     for (const target of pickTargets(project, sprite)) {
-        const ends = reachable(target).filter(({block}) => block.opcode === 'sensing_askandwait' && !block.next);
+        const {blocks} = target;
+        const ends = reachable(target).filter(({block}) => isAsk(block) && !block.next);
         if (ends.length !== 1) continue;
-        for (const [id, block] of Object.entries(target.blocks)) {
+        const continuing = [];
+        const final = [];
+        const endings = [];
+        for (const [id, block] of Object.entries(blocks)) {
             if (!block.topLevel || !['control_if', 'control_if_else'].includes(block.opcode)) continue;
             const condition = block.inputs.CONDITION;
             if (!condition || typeof condition[1] !== 'string') continue;
-            const hasAnswer = reachable(target, condition[1]).some(x => x.block.opcode === 'sensing_answer');
-            if (hasAnswer && reachable(target, id).some(x => x.block.opcode === 'sensing_askandwait')) {
-                gaps.push({ask: ends[0].id, branch: id, sprite: target.name});
+            const last = tail(blocks, id);
+            if (!last) continue;
+            if (reachable(target, condition[1]).some(x => x.block.opcode === 'sensing_answer')) {
+                (isAsk(blocks[last]) ? continuing : final).push({id, last});
+            } else if (!block.next && block.opcode === 'control_if_else' &&
+                ['SUBSTACK', 'SUBSTACK2'].every(name => {
+                    const input = block.inputs[name];
+                    return input && typeof input[1] === 'string' &&
+                        reachable(target, input[1]).some(x => x.block.opcode === 'looks_switchbackdropto');
+                })) {
+                endings.push({id, last});
             }
         }
+        if (continuing.length > 1 || final.length > 1 || !(continuing.length || final.length)) continue;
+        const parts = continuing.concat(final);
+        if (final.length && endings.length === 1 && blocks[final[0].last].opcode === 'control_if') {
+            parts.push(endings[0]);
+        }
+        const links = parts.map(({id}, i) => ({from: i ? parts[i - 1].last : ends[0].id, to: id}));
+        gaps.push({sprite: target.name, links});
     }
     return gaps.length === 1 ? gaps[0] : null;
 };

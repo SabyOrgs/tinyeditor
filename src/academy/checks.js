@@ -418,9 +418,6 @@ const runChecks = async (buffer, definition, env) => {
                 result.passed = await runner.run(check.steps);
             } else {
                 result.passed = staticCheck(project, check);
-                if (!result.passed && check.type === 'block_count' && check.opcode === 'sensing_askandwait') {
-                    result.gap = questionGap(project, check.sprite);
-                }
             }
         } catch (e) {
             result.error = String((e && e.message) || e);
@@ -434,6 +431,10 @@ const runChecks = async (buffer, definition, env) => {
         }
         results.push(result);
     }
+    // The final detached answer can fail the endings rule even when both questions are connected.
+    const questions = definition.checks.find(c => c.type === 'block_count' && c.opcode === 'sensing_askandwait');
+    const missing = results.find(r => !r.passed);
+    if (questions && missing && project) missing.gap = questionGap(project, questions.sprite);
     return results;
 };
 
