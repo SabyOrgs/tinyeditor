@@ -8,7 +8,6 @@ class Question extends React.Component {
         super(props);
         bindAll(this, [
             'handleChange',
-            'handleKeyPress',
             'handleSubmit'
         ]);
         this.state = {
@@ -18,11 +17,9 @@ class Question extends React.Component {
     handleChange (e) {
         this.setState({answer: e.target.value});
     }
-    handleKeyPress (event) {
-        if (event.key === 'Enter') this.handleSubmit();
-    }
-    handleSubmit () {
-        this.props.onQuestionAnswered(this.state.answer);
+    handleSubmit (event) {
+        event.preventDefault();
+        this.props.onQuestionAnswered(event.currentTarget.elements.namedItem('answer').value);
     }
     render () {
         return (
@@ -30,8 +27,7 @@ class Question extends React.Component {
                 answer={this.state.answer}
                 question={this.props.question}
                 onChange={this.handleChange}
-                onClick={this.handleSubmit}
-                onKeyPress={this.handleKeyPress}
+                onSubmit={this.handleSubmit}
             />
         );
     }

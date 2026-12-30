@@ -10,8 +10,7 @@ const QuestionComponent = props => {
         className,
         question,
         onChange,
-        onClick,
-        onKeyPress
+        onSubmit
     } = props;
     return (
         <div className={className}>
@@ -19,16 +18,19 @@ const QuestionComponent = props => {
                 {question ? (
                     <div className={styles.questionLabel}>{question}</div>
                 ) : null}
-                <div className={styles.questionInput}>
+                <form
+                    className={styles.questionInput}
+                    onSubmit={onSubmit}
+                >
                     <Input
                         autoFocus
                         value={answer}
                         onChange={onChange}
-                        onKeyPress={onKeyPress}
+                        name="answer"
                     />
                     <button
                         className={styles.questionSubmitButton}
-                        onClick={onClick}
+                        type="submit"
                     >
                         <img
                             className={styles.questionSubmitButtonIcon}
@@ -36,7 +38,7 @@ const QuestionComponent = props => {
                             src={enterIcon}
                         />
                     </button>
-                </div>
+                </form>
             </div>
         </div>
     );
@@ -46,8 +48,7 @@ QuestionComponent.propTypes = {
     answer: PropTypes.string,
     className: PropTypes.string,
     onChange: PropTypes.func.isRequired,
-    onClick: PropTypes.func.isRequired,
-    onKeyPress: PropTypes.func.isRequired,
+    onSubmit: PropTypes.func.isRequired,
     question: PropTypes.string
 };
 

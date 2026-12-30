@@ -5,6 +5,7 @@
  * Runs a check definition against a COPY of the project in a second, headless VM.
  * Time and randomness are virtual, so results are fast and repeatable.
  */
+import {norm, staticCheck, questionGap} from './model-checks';
 import VM from 'scratch-vm';
 import Renderer from 'scratch-render';
 import {BitmapAdapter} from '@turbowarp/scratch-svg-renderer';
@@ -12,7 +13,7 @@ import dispatch from 'scratch-vm/src/dispatch/central-dispatch';
 import {limitExtensions} from './extensions';
 
 const FRAME_MS = 1000 / 30;
-const norm = s => String(s === null || typeof s === 'undefined' ? '' : s).trim().toLowerCase();
+
 
 /** Deterministic random numbers (mulberry32). */
 const makeRandom = seed => {
@@ -23,87 +24,6 @@ const makeRandom = seed => {
         t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
         return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
     };
-};
-
-// ---------------------------------------------------------------- static checks
-
-/** Only blocks attached to a hat or a "define" count, not loose ones. */
-const reachable = target => {
-    const out = [];
-    const blocks = target.blocks || {};
-    const walk = (id, ancestors) => {
-        let current = id;
-        while (current) {
-            const b = blocks[current];
-            if (!b || Array.isArray(b)) return;
-            out.push({id: current, block: b, ancestors});
-            const nested = ancestors.concat(b.opcode);
-            for (const input of Object.values(b.inputs || {})) {
-                for (const part of input.slice(1)) {
-                    if (typeof part === 'string') walk(part, nested);
-                }
-            }
-            current = b.next;
-        }
-    };
-    for (const [id, b] of Object.entries(blocks)) {
-        if (Array.isArray(b) || !b.topLevel) continue;
-        const isHat = /^event_when|^control_start_as_clone$|^procedures_definition/.test(b.opcode) ||
-            /_when/.test(b.opcode);
-        if (isHat) walk(id, []);
-    }
-    return out;
-};
-
-const pickTargets = (project, name) => project.targets.filter(t => {
-    if (!name || name === '*') return true;
-    if (norm(name) === 'stage') return t.isStage;
-    return !t.isStage && norm(t.name) === norm(name);
-});
-
-const staticCheck = (project, c) => {
-    const targets = pickTargets(project, c.sprite);
-    const all = targets.reduce((acc, t) => acc.concat(reachable(t)), []);
-    const wanted = [].concat(c.opcode || []);
-    const matches = all.filter(x => wanted.includes(x.block.opcode));
-    switch (c.type) {
-    case 'block_used':
-        return matches.length > 0;
-    case 'block_count':
-        return matches.length >= (c.min || 1) && matches.length <= (c.max || Infinity);
-    case 'block_inside':
-        return matches.some(x => x.ancestors.some(a => [].concat(c.inside).includes(a)));
-    case 'sprite_exists':
-        return targets.length > 0;
-    case 'sprite_count':
-        return project.targets.filter(t => !t.isStage).length >= c.min;
-    case 'costume_count':
-        return targets.some(t => t.costumes.length >= c.min);
-    case 'variable_exists':
-        return project.targets.some(t => Object.values(t.variables || {}).some(v => norm(v[0]) === norm(c.name)));
-    case 'variable_count':
-        return project.targets.reduce((n, t) => n + Object.keys(t.variables || {}).length, 0) >= c.min;
-    case 'list_exists':
-        return project.targets.some(t => Object.values(t.lists || {}).some(v => norm(v[0]) === norm(c.name)));
-    case 'list_count':
-        return project.targets.reduce((n, t) => n + Object.keys(t.lists || {}).length, 0) >= c.min;
-    case 'broadcast_matched': {
-        const sent = new Set();
-        const heard = new Set();
-        for (const t of project.targets) {
-            for (const {block} of reachable(t)) {
-                if (/^event_broadcast/.test(block.opcode)) {
-                    const input = block.inputs.BROADCAST_INPUT;
-                    if (input && Array.isArray(input[1])) sent.add(norm(input[1][1]));
-                }
-                if (block.opcode === 'event_whenbroadcastreceived') heard.add(norm(block.fields.BROADCAST_OPTION[0]));
-            }
-        }
-        return [...sent].filter(s => heard.has(s)).length >= (c.min || 1);
-    }
-    default:
-        throw new Error(`Unknown check type: ${c.type}`);
-    }
 };
 
 // ---------------------------------------------------------------- live run
@@ -475,7 +395,7 @@ class Runner {
  */
 const runChecks = async (buffer, definition, env) => {
     const results = [];
-    let project = null;
+    let project = env.project;
     // Every VM shares one registry of extension services, and the newest VM takes it over.
     // Put the real project's services back afterwards, or its pen and music blocks would stop working.
     const services = Object.assign({}, dispatch.services);
@@ -498,6 +418,9 @@ const runChecks = async (buffer, definition, env) => {
                 result.passed = await runner.run(check.steps);
             } else {
                 result.passed = staticCheck(project, check);
+                if (!result.passed && check.type === 'block_count' && check.opcode === 'sensing_askandwait') {
+                    result.gap = questionGap(project, check.sprite);
+                }
             }
         } catch (e) {
             result.error = String((e && e.message) || e);

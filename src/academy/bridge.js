@@ -8,6 +8,7 @@ import {getIsShowingProject} from '../reducers/project-state';
 import {setProjectUnchanged} from '../reducers/project-changed';
 import {setPlayer, setFullScreen} from '../reducers/mode';
 import storage from '../lib/storage';
+import {projectModel, questionGap} from './model-checks';
 import runChecks from './checks';
 import {setApprovedCode, toExtensionURL, lockedSecurityManager, limitExtensions, BUILT_IN} from './extensions';
 import {setToolboxOptions, getAssembled} from './toolbox-filter';
@@ -94,6 +95,11 @@ class Bridge {
             case 'load': await this.load(payload); this.send('loaded', {}, id); break;
             case 'export': await this.exportProject(id); break;
             case 'run_checks': await this.check(payload, id); break;
+            case 'join_answer': {
+                const joined = await this.joinAnswer(payload);
+                this.send('answer_joined', {joined}, id);
+                break;
+            }
             case 'export_blocks': this.send('exported_blocks', {blocks: this.ownBlocks()}, id); break;
             case 'control': this.control(payload.action); break;
             case 'panel': window.dispatchEvent(new CustomEvent('academy-panel', {detail: payload.name})); break;
@@ -189,11 +195,29 @@ class Bridge {
         return found;
     }
 
+    /** Use a normal undoable Blockly edit, and reject a stale suggestion if the child edited the script. */
+    async joinAnswer ({sprite, ask, branch}) {
+        const vm = this.vm;
+        const gap = questionGap(projectModel(vm), sprite);
+        if (!gap || gap.ask !== ask || gap.branch !== branch || vm.editingTarget.getName() !== sprite) return false;
+        const ws = window.ScratchBlocks && window.ScratchBlocks.getMainWorkspace();
+        const first = ws && ws.getBlockById(ask);
+        const second = ws && ws.getBlockById(branch);
+        if (!first || !second || first.getNextBlock() || second.getParent() || ws.isDragging()) return false;
+        first.nextConnection.connect(second.previousConnection);
+        // Blockly delivers the move to the VM on its next event flush.
+        await new Promise(resolve => setTimeout(resolve, 0));
+        return vm.editingTarget.blocks.getBlock(ask).next === branch;
+    }
+
     async check (definition, id) {
         const {vm} = this;
         vm.stopAll();
-        const buffer = await vm.saveProjectSb3('arraybuffer');
+        // Static rules inspect exactly the graph the green flag runs. Only playback needs a second VM.
+        const project = projectModel(vm);
+        const buffer = definition.checks.some(c => c.type === 'run') ? await vm.saveProjectSb3('arraybuffer') : null;
         const results = await runChecks(buffer, definition, {
+            project,
             storage,
             securityManager: lockedSecurityManager,
             pause: () => vm.quit(),

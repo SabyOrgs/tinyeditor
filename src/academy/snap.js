@@ -92,6 +92,17 @@ const install = Blockly => {
         const pointed = nearest(mouths.filter(c => under(c, c.y_ - push(c), empty)), c => Math.abs(pointer.y - c.y_ + push(c) - (empty / 2))) ||
             nearest(mouths.filter(c => under(c, c.y_, c.targetBlock() ? c.targetBlock().height : empty)), middle);
         if (pointed) return {closest: pointed, local, radius: 0};
+        // A palette block can be grabbed far from its notch. Aim at the seam below the
+        // indicated block, even when the dragged notch is nearer the seam above it.
+        const seams = places.filter(c => c === c.sourceBlock_.nextConnection);
+        const below = y => nearest(seams.filter(c => {
+            const block = c.sourceBlock_;
+            const x = block.getRelativeToSurfaceXY().x;
+            const depth = c.isConnectedToNonInsertionMarker() ? 16 : 32;
+            return inside(pointer, block, x, y(c), block.width, depth);
+        }), c => Math.abs(pointer.y - y(c)));
+        const seam = below(c => c.y_ - push(c)) || below(c => c.y_);
+        if (seam) return {closest: seam, local, radius: 0, seam: true};
         const distance = c => Math.hypot(local.x_ + dxy.x - c.x_, top - c.y_ + push(c));
         const closest = nearest(places.filter(c => distance(c) <= radius), distance);
         return closest && {closest, local, radius: distance(closest)};
@@ -120,6 +131,13 @@ const install = Blockly => {
         return dragBlock.call(this, e, delta);
     };
 
+    // Blockly normally keeps the old preview when the dragged notch is still near it.
+    const updatePreview = manager.shouldUpdatePreviews_;
+    manager.shouldUpdatePreviews_ = function (candidate, dxy) {
+        if (candidate.seam && candidate.closest !== this.closestConnection_) return true;
+        return updatePreview.call(this, candidate, dxy);
+    };
+
     const getCandidate = manager.getCandidate_;
     manager.getCandidate_ = function (dxy) {
         const usual = getCandidate.call(this, dxy);
@@ -137,7 +155,7 @@ const install = Blockly => {
             local = block.previousConnection;
             const place = forStack(local, dxy, pointer, this.closestConnection_, this.getStartRadius_());
             // The other ends of the stack can still be closer, as when a C-block goes around blocks.
-            return place && (usual.local === local || !usual.closest || place.radius < usual.radius) ? place : usual;
+            return place && (place.seam || usual.local === local || !usual.closest || place.radius < usual.radius) ? place : usual;
         } else if (block.nextConnection && !usual.closest) {
             local = block.lastConnectionInStack();
             closest = local && forHat(local, dxy, pointer);
